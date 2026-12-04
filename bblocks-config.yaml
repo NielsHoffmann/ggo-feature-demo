@@ -8,4 +8,4 @@ imports:
   - https://nielshoffmann.github.io/ggo-register/build/register.json
 schema-oas30-downcompile: true
 viewer:
-  show-imported-depth: 1
+  show-imported-depth: 0
