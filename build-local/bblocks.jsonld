@@ -1,0 +1,545 @@
+{
+  "@context": [
+    {
+      "@base": "http://localhost:9090/register/"
+    },
+    {
+      "bblocks": "https://www.opengis.net/def/bblocks/",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "dct": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "prof": "http://www.w3.org/ns/dx/prof/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "modspec": "http://www.opengis.net/def/ont/modspec/",
+      "void": "http://rdfs.org/ns/void#",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "role": "http://www.w3.org/ns/dx/prof/role/",
+      "shacl": "https://www.w3.org/TR/shacl/",
+      "owl": "http://www.w3.org/2002/07/owl#",
+      "iana": "http://www.iana.org/assignments/",
+      "linkrel": "http://www.iana.org/assignments/relation/",
+      "oa": "http://www.w3.org/ns/oa#",
+      "baseURL": "@id",
+      "name": "rdfs:label",
+      "abstract": {
+        "@id": "dct:abstract",
+        "@type": "https://www.w3.org/ns/iana/media-types/text/markdown"
+      },
+      "description": {
+        "@id": "dct:description",
+        "@type": "https://www.w3.org/ns/iana/media-types/text/markdown"
+      },
+      "status": {
+        "@id": "bblocks:status",
+        "@type": "@id",
+        "@context": {
+          "@base": "http://www.opengis.net/def/status/"
+        }
+      },
+      "dateTimeAddition": {
+        "@id": "dct:created",
+        "@type": "xsd:dateTime"
+      },
+      "version": "dct:hasVersion",
+      "dateOfLastChange": {
+        "@id": "dct:modified",
+        "@type": "xsd:date"
+      },
+      "modified": {
+        "@id": "dct:modified",
+        "@type": "xsd:dateTime"
+      },
+      "scope": {
+        "@id": "bblocks:scope",
+        "@type": "@id",
+        "@context": {
+          "@base": "http://www.opengis.net/def/bblocks/scope/"
+        }
+      },
+      "sources": {
+        "@id": "dct:source",
+        "@context": {
+          "title": "rdfs:label",
+          "link": "@id"
+        }
+      },
+      "license": {
+        "@id": "dct:license",
+        "@context": {
+          "name": "rdfs:label",
+          "url": {
+            "@id": "rdfs:seeAlso",
+            "@type": "@id"
+          }
+        }
+      },
+      "schema": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "ldContext": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "sourceLdContext": {
+        "@id": "bblocks:hasSourceJsonLdContext",
+        "@type": "@id"
+      },
+      "documentation": {
+        "@id": "dct:description",
+        "@type": "@id",
+        "@container": "@index",
+        "@index": "dct:identifier",
+        "@context": {
+          "mediatype": "dct:format",
+          "url": {
+            "@id": "rdfs:isDefinedBy",
+            "@type": "@id"
+          }
+        }
+      },
+      "rdfs:isDefinedBy": {
+        "@type": "@id"
+      },
+      "hasConcepts": {
+        "@reverse": "skos:inScheme"
+      },
+      "dependsOn": {
+        "@id": "bblocks:dependsOn",
+        "@type": "@id"
+      },
+      "isProfileOf": {
+        "@id": "prof:isProfileOf",
+        "@type": "@id"
+      },
+      "isDescribedBy": {
+        "@id": "http://www.iana.org/assignments/relation/describedby",
+        "@type": "@id"
+      },
+      "hasFormat": {
+        "@id": "dct:hasFormat",
+        "@type": "@id"
+      },
+      "seeAlso": {
+        "@id": "rdfs:seeAlso",
+        "@type": "@id"
+      },
+      "tags": "dcat:keyword",
+      "shaclShapes": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "validationReport": {
+        "@id": "bblocks:hasValidationReport",
+        "@type": "@id"
+      },
+      "validationPassed": "bblocks:validationPassed",
+      "imports": {
+        "@id": "owl:imports",
+        "@type": "@id"
+      },
+      "conformanceClasses": {
+        "@id": "modspec:class",
+        "@type": "@id"
+      },
+      "requirementClasses": {
+        "@id": "modspec:requirementsClass",
+        "@type": "@id"
+      },
+      "sparqlEndpoint": {
+        "@id": "void:sparqlEndpoint",
+        "@type": "@id"
+      },
+      "viewerURL": {
+        "@id": "foaf:homepage",
+        "@type": "@id"
+      },
+      "dct:conformsTo": {
+        "@type": "@id"
+      },
+      "prof:hasRole": {
+        "@type": "@id"
+      },
+      "prof:hasArtifact": {
+        "@type": "@id"
+      },
+      "rdfs:seeAlso": {
+        "@type": "@id"
+      },
+      "ontology": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "links": {
+        "@id": "prof:hasResource",
+        "@context": "https://opengeospatial.github.io/bblocks/annotated-schemas/ogc-utils/json-link/context.jsonld"
+      },
+      "concept": {
+        "@id": "skos:closeMatch",
+        "@type": "@id"
+      },
+      "rdfType": {
+        "@id": "rdfs:subClassOf",
+        "@type": "@id"
+      },
+      "resources": {
+        "@id": "prof:hasResource",
+        "@context": {
+          "role": {
+            "@id": "prof:hasRole",
+            "@type": "@id"
+          },
+          "constraints": "role:constraints",
+          "example": "role:example",
+          "guidance": "role:guidance",
+          "mapping": "role:mapping",
+          "schema": "role:schema",
+          "specification": "role:specification",
+          "validation": "role:validation",
+          "vocabulary": "role:vocabulary",
+          "data": "role:data",
+          "requirements": "role:requirements",
+          "terms": "role:terms",
+          "references": "role:references",
+          "ref": {
+            "@id": "prof:hasArtifact",
+            "@type": "@id"
+          },
+          "format": "dct:format",
+          "conformsTo": {
+            "@id": "dct:conformsTo",
+            "@type": "@id"
+          }
+        }
+      }
+    }
+  ],
+  "metaRegistry": "https://w3id.org/ogc/bblocks/meta-register.json",
+  "name": "Building Blocks - GGO-scorefeatures in JSON-FG voor OGC API Features",
+  "abstract": "JSON-FG- en OGC API Features-profielen die GGO-scoreblokken uit een afzonderlijk register hergebruiken.",
+  "description": "Demonstratieregister met een generieke GGO-scorefeature, NO2- en PM10-profielen, een JSON-FG FeatureCollection-respons en JSON-LD-semantiek.",
+  "modified": "2026-12-04T14:40:26.131632",
+  "tooling": {
+    "bblocks-postprocess": {
+      "commitId": "6d8842131904bcae9400921982532794e8f2543a",
+      "shortCommitId": "6d88421",
+      "date": "2026-12-04T13:49:21+00:00"
+    }
+  },
+  "gitRepository": "https://github.com/NielsHoffmann/ggo-feature-demo.git",
+  "gitHubRepository": "https://github.com/NielsHoffmann/ggo-feature-demo/",
+  "baseURL": "http://localhost:9090/register/",
+  "validationReport": "http://localhost:9090/register/build-local/tests/report.html",
+  "validationReportJson": "http://localhost:9090/register/build-local/tests/report.json",
+  "imports": [
+    "https://opengeospatial.github.io/bblocks/register.json",
+    "https://nielshoffmann.github.io/ggo-register/build/register.json"
+  ],
+  "viewer": {
+    "showImported": 1
+  },
+  "remoteCacheDir": "http://localhost:9090/register/build-local/annotated/_cache",
+  "links": [
+    {
+      "rel": "self",
+      "href": "http://localhost:9090/register/build-local/register.json",
+      "type": "application/json",
+      "title": "This Building Blocks Register in JSON format"
+    },
+    {
+      "rel": "self",
+      "href": "http://localhost:9090/register/build-local/bblocks.ttl",
+      "type": "text/turtle",
+      "title": "This Building Blocks Register in RDF Turtle format"
+    },
+    {
+      "rel": "self",
+      "href": "http://localhost:9090/register/build-local/bblocks.jsonld",
+      "type": "application/ld+json",
+      "title": "This Building Blocks Register in JSON-LD format"
+    }
+  ],
+  "@type": [
+    "skos:ConceptScheme",
+    "dcat:Catalog",
+    "bblocks:BBlocksRegister"
+  ],
+  "skos:prefLabel": "Building Blocks - GGO-scorefeatures in JSON-FG voor OGC API Features",
+  "hasConcepts": [
+    {
+      "itemIdentifier": "geonovum-labs.ggo.features.core.score-feature",
+      "name": "GGO-score als JSON-FG Feature",
+      "abstract": "JSON-FG Feature met native geometrie, WGS 84 fallback, temporele informatie en een ge\u00efmporteerd generiek GGO-score-resultaat.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-03T08:32:26+01:00",
+      "itemClass": "schema",
+      "version": "0.3",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "json-fg",
+        "ogc-api-features",
+        "score",
+        "json-ld"
+      ],
+      "isProfileOf": [
+        "bblocks://ogc.geo.json-fg.feature",
+        "bblocks://geonovum-labs.ggo.core.score-result"
+      ],
+      "shaclShapes": [
+        {
+          "prof:hasArtifact": [
+            "https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl"
+          ],
+          "rdfs:seeAlso": "bblocks://ogc.geo.features.feature",
+          "prof:hasRole": "role:validation",
+          "dct:format": "text/turtle",
+          "dct:conformsTo": "shacl:"
+        }
+      ],
+      "dependsOn": [
+        "bblocks://geonovum-labs.ggo.core.score-result",
+        "bblocks://ogc.geo.json-fg.feature"
+      ],
+      "ldContext": {
+        "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "schema": [
+        {
+          "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "http://localhost:9090/register/_sources/core/score-feature/schema.yaml",
+      "sourceLdContext": "http://localhost:9090/register/_sources/core/score-feature/context.jsonld",
+      "resolvedSchemaProperties": "http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/resolvedProperties.json",
+      "sourceFiles": "http://localhost:9090/register/_sources/core/score-feature/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-feature-demo/build-local/tests/ggo/features/core/score-feature/",
+      "documentation": {
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "http://localhost:9090/register/build-local/generateddocs/json-full/ggo/features/core/score-feature/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "http://localhost:9090/register/build-local/generateddocs/markdown/ggo/features/core/score-feature/index.md"
+        }
+      },
+      "@id": "bblocks://geonovum-labs.ggo.features.core.score-feature",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "GGO-score als JSON-FG Feature",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "http://localhost:9090/register/"
+      }
+    },
+    {
+      "itemIdentifier": "geonovum-labs.ggo.features.score.luchtkwaliteit-no2",
+      "name": "Luchtkwaliteit \u2013 NO\u2082 als JSON-FG Feature",
+      "abstract": "JSON-FG/OGC API Feature met het ge\u00efmporteerde GGO-scoreblok Luchtkwaliteit \u2013 NO\u2082.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-03T08:32:26+01:00",
+      "itemClass": "schema",
+      "version": "0.3",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "json-fg",
+        "ogc-api-features",
+        "score",
+        "lucht",
+        "json-ld"
+      ],
+      "isProfileOf": [
+        "bblocks://geonovum-labs.ggo.features.core.score-feature",
+        "bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2"
+      ],
+      "shaclShapes": [
+        {
+          "prof:hasArtifact": [
+            "https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl"
+          ],
+          "rdfs:seeAlso": "bblocks://ogc.geo.features.feature",
+          "prof:hasRole": "role:validation",
+          "dct:format": "text/turtle",
+          "dct:conformsTo": "shacl:"
+        }
+      ],
+      "dependsOn": [
+        "bblocks://geonovum-labs.ggo.features.core.score-feature",
+        "bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2"
+      ],
+      "ldContext": {
+        "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-no2/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "schema": [
+        {
+          "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-no2/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-no2/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "http://localhost:9090/register/_sources/score/luchtkwaliteit-no2/schema.yaml",
+      "sourceLdContext": "http://localhost:9090/register/_sources/score/luchtkwaliteit-no2/context.jsonld",
+      "resolvedSchemaProperties": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-no2/resolvedProperties.json",
+      "sourceFiles": "http://localhost:9090/register/_sources/score/luchtkwaliteit-no2/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-feature-demo/build-local/tests/ggo/features/score/luchtkwaliteit-no2/",
+      "documentation": {
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "http://localhost:9090/register/build-local/generateddocs/json-full/ggo/features/score/luchtkwaliteit-no2/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "http://localhost:9090/register/build-local/generateddocs/markdown/ggo/features/score/luchtkwaliteit-no2/index.md"
+        }
+      },
+      "@id": "bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-no2",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Luchtkwaliteit \u2013 NO\u2082 als JSON-FG Feature",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "http://localhost:9090/register/"
+      }
+    },
+    {
+      "itemIdentifier": "geonovum-labs.ggo.features.score.luchtkwaliteit-pm10",
+      "name": "Luchtkwaliteit \u2013 PM10 als JSON-FG Feature",
+      "abstract": "JSON-FG/OGC API Feature met het ge\u00efmporteerde GGO-scoreblok Luchtkwaliteit \u2013 PM10.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-03T08:32:26+01:00",
+      "itemClass": "schema",
+      "version": "0.3",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "json-fg",
+        "ogc-api-features",
+        "score",
+        "lucht",
+        "json-ld"
+      ],
+      "isProfileOf": [
+        "bblocks://geonovum-labs.ggo.features.core.score-feature",
+        "bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10"
+      ],
+      "shaclShapes": [
+        {
+          "prof:hasArtifact": [
+            "https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl"
+          ],
+          "rdfs:seeAlso": "bblocks://ogc.geo.features.feature",
+          "prof:hasRole": "role:validation",
+          "dct:format": "text/turtle",
+          "dct:conformsTo": "shacl:"
+        }
+      ],
+      "dependsOn": [
+        "bblocks://geonovum-labs.ggo.features.core.score-feature",
+        "bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10"
+      ],
+      "ldContext": {
+        "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "schema": [
+        {
+          "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "http://localhost:9090/register/_sources/score/luchtkwaliteit-pm10/schema.yaml",
+      "sourceLdContext": "http://localhost:9090/register/_sources/score/luchtkwaliteit-pm10/context.jsonld",
+      "resolvedSchemaProperties": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/resolvedProperties.json",
+      "sourceFiles": "http://localhost:9090/register/_sources/score/luchtkwaliteit-pm10/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-feature-demo/build-local/tests/ggo/features/score/luchtkwaliteit-pm10/",
+      "documentation": {
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "http://localhost:9090/register/build-local/generateddocs/json-full/ggo/features/score/luchtkwaliteit-pm10/index.json"
+        },
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "http://localhost:9090/register/build-local/generateddocs/markdown/ggo/features/score/luchtkwaliteit-pm10/index.md"
+        }
+      },
+      "@id": "bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-pm10",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Luchtkwaliteit \u2013 PM10 als JSON-FG Feature",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "http://localhost:9090/register/"
+      }
+    }
+  ],
+  "skos:hasTopConcept": [
+    {
+      "@id": "bblocks://geonovum-labs.ggo.features.core.score-feature"
+    },
+    {
+      "@id": "bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-no2"
+    },
+    {
+      "@id": "bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-pm10"
+    }
+  ]
+}

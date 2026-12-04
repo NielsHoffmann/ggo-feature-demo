@@ -1,0 +1,124 @@
+Validation report for geonovum-labs.ggo.features.score.luchtkwaliteit-no2 - Luchtkwaliteit – NO₂ als JSON-FG Feature
+=== General ===
+Test was expected to fail and it did.
+=== End General ===
+
+=== Files ===
+Using missing-place-fail.json from test resources
+JSON-LD context is present - uplifting
+Output JSON-LD missing-place-fail.jsonld created
+Output Turtle missing-place-fail.ttl created
+=== End Files ===
+
+=== JSON Schema ===
+
+** Validation error **
+ValidationError: 'place' is a required property
+
+Failed validating 'required' in schema['allOf'][0]['allOf'][1]:
+    {'type': 'object',
+     'required': ['type',
+                  'id',
+                  'place',
+                  'geometry',
+                  'coordRefSys',
+                  'time',
+                  'featureType',
+                  'featureSchema',
+                  'properties'],
+     'properties': {'type': {'const': 'Feature', 'x-jsonld-id': '@type'},
+                    'id': {'type': 'string',
+                           'minLength': 1,
+                           'x-jsonld-id': '@id'},
+                    'conformsTo': {'allOf': [{'$ref': 'https://schemas.opengis.net/json-fg/conformsto.json'},
+                                             {'contains': {'const': 'http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas'}}],
+                                   'x-jsonld-id': 'http://purl.org/dc/terms/conformsTo',
+                                   'x-jsonld-type': '@id',
+                                   'x-jsonld-container': '@set'},
+                    'coordRefSys': {'type': 'string',
+                                    'format': 'uri',
+                                    'x-jsonld-id': 'http://www.opengis.net/ont/geosparql#hasSpatialReferenceSystem',
+                                    'x-jsonld-type': '@id'},
+                    'place': {'type': ['object', 'null'],
+                              'x-jsonld-id': 'http://www.opengis.net/ont/geosparql#hasGeometry',
+                              'x-jsonld-type': '@json'},
+                    'geometry': {'type': ['object', 'null'],
+                                 'x-jsonld-id': 'https://data.provincie-utrecht.nl/def/ggo#fallbackGeometry',
+                                 'x-jsonld-type': '@json'},
+                    'time': {'type': ['object', 'null'],
+                             'x-jsonld-id': 'http://purl.org/dc/terms/temporal',
+                             'x-jsonld-type': '@json'},
+                    'featureType': {'type': 'string',
+                                    'minLength': 1,
+                                    'x-jsonld-id': 'http://purl.org/dc/terms/type'},
+                    'featureSchema': {'type': 'string',
+                                      'format': 'uri',
+                                      'x-jsonld-id': 'http://www.w3.org/2000/01/rdf-schema#isDefinedBy',
+                                      'x-jsonld-type': '@id'},
+                    'properties': {'$ref': 'https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml',
+                                   'x-jsonld-id': 'https://data.provincie-utrecht.nl/def/ggo#scoreResult'}}}
+
+On instance:
+    {'type': 'Feature',
+     'id': 'urn:example:ggo:feature:no2-001',
+     'conformsTo': ['http://www.opengis.net/spec/json-fg-1/1.0/conf/core',
+                    'http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas'],
+     'featureType': 'GGO_NO2Score',
+     'featureSchema': 'https://example.org/schemas/ggo/luchtkwaliteit-no2-score-feature',
+     'time': {'timestamp': '2026-12-04T10:30:00Z'},
+     'coordRefSys': 'http://www.opengis.net/def/crs/EPSG/0/28992',
+     'geometry': {'type': 'Polygon',
+                  'coordinates': [[[5.105, 52.09],
+                                   [5.115, 52.09],
+                                   [5.115, 52.097],
+                                   [5.105, 52.097],
+                                   [5.105, 52.09]]]},
+     'properties': {'indicator': 'geonovum-labs.ggo.score.luchtkwaliteit-no2',
+                    'resultType': 'score',
+                    'theme': 'lucht',
+                    'healthFunction': 'bescherming',
+                    'projectAreaId': 'urn:example:ggo:plangebied:no2-001',
+                    'areaType': 'buiten-centrum',
+                    'score': 8.0,
+                    'qualityLevel': 'basis',
+                    'calculatedAt': '2026-12-04T11:00:00Z',
+                    'method': 'GGO-classificatie: som(aantal × deelscore) '
+                              '/ som(aantal), begrensd op 0–10; regels '
+                              'herleidbaar via '
+                              'observations[].classificationRule.',
+                    'observations': [{'observationId': 'no2-observation-1',
+                                      'staObservationId': 'no2-observation-1',
+                                      'staSelfLink': 'https://example.org/v1.1/Observations(%27no2-observation-1%27)',
+                                      'phenomenonTime': '2026-12-04T10:30:00Z',
+                                      'resultTime': '2026-12-04T10:35:00Z',
+                                      'datastreamId': 'no2-jaargemiddelde',
+                                      'datastreamLink': 'https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream',
+                                      'featureOfInterestLink': 'https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest',
+                                      'metric': 'jaargemiddelde NO₂',
+                                      'value': 18.5,
+                                      'unit': 'µg/m³',
+                                      'unitDefinition': 'https://qudt.org/vocab/unit/MicroGM-PER-M3',
+                                      'class': '10-20',
+                                      'count': 1,
+                                      'classificationRule': 'https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20',
+                                      'partialScore': 8}],
+                    'sourceData': [{'title': 'Synthetische SensorThings '
+                                             'Observation voor de '
+                                             'GGO-featuredemo',
+                                    'version': '0.4',
+                                    'retrievedAt': '2026-12-04T11:00:00Z'}],
+                    'scenario': 'feature-demo',
+                    'remarks': 'Niet gebruiken voor besluitvorming.'}}
+=== End JSON Schema ===
+
+=== SHACL ===
+Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
+Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
+ - Shape geojson:FeatureShape: <urn:example:ggo:feature:no2-001>
+ - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape geojson:GeometryShape: *none*
+ - Shape geojson:LinkShape: *none*
+
+=== End SHACL ===
+

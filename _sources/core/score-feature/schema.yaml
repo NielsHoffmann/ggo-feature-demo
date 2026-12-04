@@ -1,0 +1,51 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: GGO-score als JSON-FG Feature
+description: Profileert een JSON-FG Feature met een GGO-score-resultaat in properties,
+  een native place-geometrie en een GeoJSON fallback-geometrie.
+allOf:
+- $ref: https://schemas.opengis.net/json-fg/feature.json
+- type: object
+  required:
+  - type
+  - id
+  - place
+  - geometry
+  - coordRefSys
+  - time
+  - featureType
+  - featureSchema
+  - properties
+  properties:
+    type:
+      const: Feature
+    id:
+      type: string
+      minLength: 1
+    conformsTo:
+      allOf:
+      - $ref: https://schemas.opengis.net/json-fg/conformsto.json
+      - contains:
+          const: http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas
+    coordRefSys:
+      type: string
+      format: uri
+    place:
+      type:
+      - object
+      - 'null'
+    geometry:
+      type:
+      - object
+      - 'null'
+    time:
+      type:
+      - object
+      - 'null'
+    featureType:
+      type: string
+      minLength: 1
+    featureSchema:
+      type: string
+      format: uri
+    properties:
+      $ref: bblocks://geonovum-labs.ggo.core.score-result

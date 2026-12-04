@@ -1,5 +1,7 @@
 #!/bin/bash
 # Process building blocks
+# Keep Git Bash on Windows from rewriting the container paths below (e.g. /workspace) into Windows paths
+export MSYS_NO_PATHCONV=1
 if [ -f '.volumes' ]; then
   VOLUMES=$(while read -r line; do
     if [[ "${line}" != /* ]]; then

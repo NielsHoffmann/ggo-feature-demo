@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "type": "@type",
+    "id": "@id",
+    "featureType": "dct:type",
+    "featureSchema": {
+      "@id": "rdfs:isDefinedBy",
+      "@type": "@id"
+    },
+    "time": {
+      "@id": "dct:temporal",
+      "@type": "@json"
+    },
+    "coordRefSys": {
+      "@id": "geo:hasSpatialReferenceSystem",
+      "@type": "@id"
+    },
+    "place": {
+      "@id": "geo:hasGeometry",
+      "@type": "@json"
+    },
+    "geometry": {
+      "@id": "ggo:fallbackGeometry",
+      "@type": "@json"
+    },
+    "properties": {
+      "@context": {
+        "indicator": "ggo:indicator",
+        "resultType": "ggo:resultType",
+        "theme": "ggo:theme",
+        "healthFunction": "ggo:healthFunction",
+        "projectAreaId": "ggo:projectAreaId",
+        "areaType": "ggo:areaType",
+        "scenario": "ggo:scenario",
+        "score": "ggo:score",
+        "qualityLevel": "ggo:qualityLevel",
+        "calculatedAt": "ggo:calculatedAt",
+        "method": "ggo:method",
+        "observations": {
+          "@context": {
+            "observationId": "ggo:observationId",
+            "classificationRule": "ggo:classificationRule",
+            "partialScore": "ggo:partialScore",
+            "staObservationId": "ggo:staObservationId",
+            "staSelfLink": {
+              "@id": "ggo:staSelfLink",
+              "@type": "@id"
+            },
+            "phenomenonTime": "http://www.w3.org/ns/sosa/phenomenonTime",
+            "resultTime": "http://www.w3.org/ns/sosa/resultTime",
+            "datastreamId": "ggo:datastreamId",
+            "datastreamLink": {
+              "@id": "ggo:datastreamLink",
+              "@type": "@id"
+            },
+            "featureOfInterestLink": {
+              "@id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+              "@type": "@id"
+            },
+            "unitDefinition": {
+              "@id": "http://qudt.org/schema/qudt/unit",
+              "@type": "@id"
+            }
+          },
+          "@id": "ggo:observations"
+        },
+        "sourceData": "ggo:sourceData",
+        "remarks": "ggo:remarks"
+      },
+      "@id": "ggo:scoreResult"
+    },
+    "conformsTo": {
+      "@id": "dct:conformsTo",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "Feature": "geojson:Feature",
+    "FeatureCollection": "geojson:FeatureCollection",
+    "features": {
+      "@id": "geojson:features",
+      "@container": "@set"
+    },
+    "bbox": {
+      "@id": "geojson:bbox",
+      "@type": "@json"
+    },
+    "links": {
+      "@id": "ggo:links",
+      "@container": "@set",
+      "@context": {
+        "href": {
+          "@id": "ggo:href",
+          "@type": "@id"
+        },
+        "rel": "ggo:rel",
+        "type": "ggo:mediaType",
+        "title": "dct:title",
+        "hreflang": "dct:language"
+      }
+    },
+    "timeStamp": {
+      "@id": "prov:generatedAtTime",
+      "@type": "xsd:dateTime"
+    },
+    "numberMatched": {
+      "@id": "ggo:numberMatched",
+      "@type": "xsd:integer"
+    },
+    "numberReturned": {
+      "@id": "ggo:numberReturned",
+      "@type": "xsd:integer"
+    },
+    "geojson": "https://purl.org/geojson/vocab#",
+    "dct": "http://purl.org/dc/terms/",
+    "ggo": "https://data.provincie-utrecht.nl/def/ggo#",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "@version": 1.1
+  }
+}

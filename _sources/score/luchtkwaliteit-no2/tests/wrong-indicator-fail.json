@@ -1,0 +1,109 @@
+{
+  "type": "Feature",
+  "id": "urn:example:ggo:feature:no2-001",
+  "conformsTo": [
+    "http://www.opengis.net/spec/json-fg-1/1.0/conf/core",
+    "http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"
+  ],
+  "featureType": "GGO_NO2Score",
+  "featureSchema": "https://example.org/schemas/ggo/luchtkwaliteit-no2-score-feature",
+  "time": {
+    "timestamp": "2026-12-04T10:30:00Z"
+  },
+  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
+  "place": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          135659.487,
+          455786.498
+        ],
+        [
+          136344.825,
+          455783.883
+        ],
+        [
+          136347.743,
+          456562.694
+        ],
+        [
+          135662.513,
+          456565.309
+        ],
+        [
+          135659.487,
+          455786.498
+        ]
+      ]
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          5.105,
+          52.09
+        ],
+        [
+          5.115,
+          52.09
+        ],
+        [
+          5.115,
+          52.097
+        ],
+        [
+          5.105,
+          52.097
+        ],
+        [
+          5.105,
+          52.09
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "indicator": "geonovum-labs.ggo.score.onjuiste-indicator",
+    "resultType": "score",
+    "theme": "lucht",
+    "healthFunction": "bescherming",
+    "projectAreaId": "urn:example:ggo:plangebied:no2-001",
+    "areaType": "buiten-centrum",
+    "score": 8.0,
+    "qualityLevel": "basis",
+    "calculatedAt": "2026-12-04T11:00:00Z",
+    "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
+    "observations": [
+      {
+        "observationId": "no2-observation-1",
+        "staObservationId": "no2-observation-1",
+        "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
+        "phenomenonTime": "2026-12-04T10:30:00Z",
+        "resultTime": "2026-12-04T10:35:00Z",
+        "datastreamId": "no2-jaargemiddelde",
+        "datastreamLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream",
+        "featureOfInterestLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest",
+        "metric": "jaargemiddelde NO₂",
+        "value": 18.5,
+        "unit": "µg/m³",
+        "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+        "class": "10-20",
+        "count": 1,
+        "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
+        "partialScore": 8
+      }
+    ],
+    "sourceData": [
+      {
+        "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+        "version": "0.4",
+        "retrievedAt": "2026-12-04T11:00:00Z"
+      }
+    ],
+    "scenario": "feature-demo",
+    "remarks": "Niet gebruiken voor besluitvorming."
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/context.jsonld",
+  "type": "Feature",
+  "id": "urn:example:ggo:feature:pm10-001",
+  "conformsTo": [
+    "http://www.opengis.net/spec/json-fg-1/1.0/conf/core",
+    "http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"
+  ],
+  "featureType": "GGO_PM10Score",
+  "featureSchema": "https://example.org/schemas/ggo/luchtkwaliteit-pm10-score-feature",
+  "time": {
+    "timestamp": "2026-12-04T10:30:00Z"
+  },
+  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          5.118,
+          52.088
+        ],
+        [
+          5.126,
+          52.088
+        ],
+        [
+          5.126,
+          52.095
+        ],
+        [
+          5.118,
+          52.095
+        ],
+        [
+          5.118,
+          52.088
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
+    "resultType": "score",
+    "theme": "lucht",
+    "healthFunction": "bescherming",
+    "projectAreaId": "urn:example:ggo:plangebied:pm10-001",
+    "areaType": "groenstedelijk",
+    "score": 8.0,
+    "qualityLevel": "basis",
+    "calculatedAt": "2026-12-04T11:00:00Z",
+    "method": "GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.",
+    "observations": [
+      {
+        "observationId": "pm10-observation-1",
+        "staObservationId": "pm10-observation-1",
+        "staSelfLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)",
+        "phenomenonTime": "2026-12-04T10:30:00Z",
+        "resultTime": "2026-12-04T10:35:00Z",
+        "datastreamId": "pm10-jaargemiddelde",
+        "datastreamLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream",
+        "featureOfInterestLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest",
+        "metric": "jaargemiddelde PM10",
+        "value": 15.2,
+        "unit": "\u00b5g/m\u00b3",
+        "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+        "class": "15-20",
+        "count": 1,
+        "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-15-20",
+        "partialScore": 8
+      }
+    ],
+    "sourceData": [
+      {
+        "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+        "version": "0.4",
+        "retrievedAt": "2026-12-04T11:00:00Z"
+      }
+    ],
+    "scenario": "feature-demo",
+    "remarks": "Niet gebruiken voor besluitvorming."
+  }
+}

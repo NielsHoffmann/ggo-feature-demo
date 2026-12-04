@@ -1,0 +1,34 @@
+{
+  "@context": "http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/context.jsonld",
+  "type": "Feature",
+  "id": "urn:example:ggo:feature:no2-001",
+  "properties": {
+    "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+    "resultType": "score",
+    "theme": "lucht",
+    "healthFunction": "bescherming",
+    "projectAreaId": "urn:example:ggo:plangebied:no2-001",
+    "areaType": "buiten-centrum",
+    "scenario": "voorbeeldvariant",
+    "score": 8,
+    "qualityLevel": "basis",
+    "calculatedAt": "2026-12-03T08:32:26+01:00",
+    "method": "Synthetisch demonstratievoorbeeld; geen vastgesteld GGO-rekenresultaat.",
+    "observations": [
+      {
+        "metric": "jaargemiddelde NO\u2082",
+        "value": 18.5,
+        "unit": "\u00b5g/m\u00b3",
+        "class": "fictieve-voorbeeldklasse"
+      }
+    ],
+    "sourceData": [
+      {
+        "title": "Synthetische voorbeelddata voor schema-validatie",
+        "version": "0.1",
+        "retrievedAt": "2026-12-03T08:32:26+01:00"
+      }
+    ],
+    "remarks": "Niet gebruiken voor besluitvorming."
+  }
+}

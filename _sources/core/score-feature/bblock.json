@@ -1,0 +1,21 @@
+{
+  "name": "GGO-score als JSON-FG Feature",
+  "abstract": "JSON-FG Feature met native geometrie, WGS 84 fallback, temporele informatie en een geïmporteerd generiek GGO-score-resultaat.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-03T08:32:26+01:00",
+  "itemClass": "schema",
+  "version": "0.3",
+  "dateOfLastChange": "2026-12-04",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "json-fg",
+    "ogc-api-features",
+    "score",
+    "json-ld"
+  ],
+  "isProfileOf": [
+    "ogc.geo.json-fg.feature",
+    "geonovum-labs.ggo.core.score-result"
+  ]
+}

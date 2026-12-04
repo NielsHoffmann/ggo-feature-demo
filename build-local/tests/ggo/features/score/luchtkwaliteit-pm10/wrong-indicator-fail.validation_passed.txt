@@ -1,0 +1,35 @@
+Validation report for geonovum-labs.ggo.features.score.luchtkwaliteit-pm10 - Luchtkwaliteit – PM10 als JSON-FG Feature
+=== General ===
+Test was expected to fail and it did.
+=== End General ===
+
+=== Files ===
+Using wrong-indicator-fail.json from test resources
+JSON-LD context is present - uplifting
+Output JSON-LD wrong-indicator-fail.jsonld created
+Output Turtle wrong-indicator-fail.ttl created
+=== End Files ===
+
+=== JSON Schema ===
+
+** Validation error **
+ValidationError: 'geonovum-labs.ggo.score.luchtkwaliteit-pm10' was expected
+
+Failed validating 'const' in schema['allOf'][1]['properties']['properties']['allOf'][1]['properties']['indicator']:
+    {'const': 'geonovum-labs.ggo.score.luchtkwaliteit-pm10'}
+
+On instance['properties']['indicator']:
+    'geonovum-labs.ggo.score.onjuiste-indicator'
+=== End JSON Schema ===
+
+=== SHACL ===
+Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
+Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
+ - Shape geojson:FeatureShape: <urn:example:ggo:feature:pm10-001>
+ - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
+ - Shape geojson:GeometryShape: *none*
+ - Shape geojson:LinkShape: *none*
+
+=== End SHACL ===
+

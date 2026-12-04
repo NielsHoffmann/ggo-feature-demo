@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Luchtkwaliteit – NO₂
+description: Drukt de luchtkwaliteit uit aan de hand van NO₂-concentratieklassen en de daaraan blootgestelde woningen of populatie.
+allOf:
+- $ref: bblocks://geonovum-labs.ggo.core.score-result
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.luchtkwaliteit-no2
+    resultType:
+      const: score
+    theme:
+      const: lucht
+    healthFunction:
+      const: bescherming

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.opengis.net/json-fg/featurecollection.json",
+  "title": "JSON-FG feature collection (compact local validation fixture)",
+  "type": "object",
+  "required": [
+    "type",
+    "features"
+  ],
+  "properties": {
+    "type": {
+      "const": "FeatureCollection"
+    },
+    "conformsTo": {
+      "$ref": "https://schemas.opengis.net/json-fg/conformsto.json"
+    },
+    "coordRefSys": {
+      "type": "string",
+      "format": "uri"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.opengis.net/json-fg/feature.json"
+      }
+    },
+    "bbox": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "number"
+      }
+    }
+  },
+  "additionalProperties": true
+}

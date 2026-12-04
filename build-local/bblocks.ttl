@@ -1,0 +1,213 @@
+@prefix bblocks: <https://www.opengis.net/def/bblocks/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix iana: <http://www.iana.org/assignments/> .
+@prefix linkrel: <http://www.iana.org/assignments/relation/> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prof: <http://www.w3.org/ns/dx/prof/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix role: <http://www.w3.org/ns/dx/prof/role/> .
+@prefix schema: <https://schema.org/> .
+@prefix shacl: <https://www.w3.org/TR/shacl/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-no2> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Luchtkwaliteit – NO₂ als JSON-FG Feature" ;
+    dct:abstract "JSON-FG/OGC API Feature met het geïmporteerde GGO-scoreblok Luchtkwaliteit – NO₂."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-03T08:32:26+01:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <http://localhost:9090/register/build-local/generateddocs/markdown/ggo/features/score/luchtkwaliteit-no2/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <http://localhost:9090/register/build-local/generateddocs/json-full/ggo/features/score/luchtkwaliteit-no2/index.json> ] ;
+    dct:hasVersion "0.3" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <http://localhost:9090/register/> ;
+    skos:prefLabel "Luchtkwaliteit – NO₂ als JSON-FG Feature" ;
+    skos:topConceptOf <http://localhost:9090/register/> ;
+    dcat:keyword "ggo",
+        "json-fg",
+        "json-ld",
+        "lucht",
+        "ogc-api-features",
+        "score" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-no2/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-no2/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-no2/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.features.core.score-feature>,
+        <bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.features.core.score-feature>,
+        <bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2> ;
+    bblocks:hasSourceJsonLdContext <http://localhost:9090/register/_sources/score/luchtkwaliteit-no2/context.jsonld> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-pm10> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Luchtkwaliteit – PM10 als JSON-FG Feature" ;
+    dct:abstract "JSON-FG/OGC API Feature met het geïmporteerde GGO-scoreblok Luchtkwaliteit – PM10."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-03T08:32:26+01:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <http://localhost:9090/register/build-local/generateddocs/markdown/ggo/features/score/luchtkwaliteit-pm10/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <http://localhost:9090/register/build-local/generateddocs/json-full/ggo/features/score/luchtkwaliteit-pm10/index.json> ] ;
+    dct:hasVersion "0.3" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <http://localhost:9090/register/> ;
+    skos:prefLabel "Luchtkwaliteit – PM10 als JSON-FG Feature" ;
+    skos:topConceptOf <http://localhost:9090/register/> ;
+    dcat:keyword "ggo",
+        "json-fg",
+        "json-ld",
+        "lucht",
+        "ogc-api-features",
+        "score" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/score/luchtkwaliteit-pm10/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.features.core.score-feature>,
+        <bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.features.core.score-feature>,
+        <bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10> ;
+    bblocks:hasSourceJsonLdContext <http://localhost:9090/register/_sources/score/luchtkwaliteit-pm10/context.jsonld> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<http://localhost:9090/register/build-local/bblocks.ttl> a prov:Entity ;
+    dct:format "text/turtle" ;
+    prov:wasAttributedTo _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ;
+    prov:wasGeneratedBy [ a prov:Activity ;
+            prov:endedAtTime "2026-12-04T14:40:38.002921"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-04T14:40:37.877775"^^xsd:dateTime ;
+            prov:used [ a prov:Entity ;
+                    dct:format "application/json" ;
+                    dct:hasVersion "git:f3828e85fb4651dc7a52f71e29b79c8953f8fe25" ;
+                    rdfs:seeAlso <http://localhost:9090/register/build-local/register.json> ],
+                [ a prov:Entity ;
+                    dct:format "application/yaml" ;
+                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ] ;
+            prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
+
+<bblocks://geonovum-labs.ggo.features.core.score-feature> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "GGO-score als JSON-FG Feature" ;
+    dct:abstract "JSON-FG Feature met native geometrie, WGS 84 fallback, temporele informatie en een geïmporteerd generiek GGO-score-resultaat."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-03T08:32:26+01:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <http://localhost:9090/register/build-local/generateddocs/json-full/ggo/features/core/score-feature/index.json> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <http://localhost:9090/register/build-local/generateddocs/markdown/ggo/features/core/score-feature/index.md> ] ;
+    dct:hasVersion "0.3" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <http://localhost:9090/register/> ;
+    skos:prefLabel "GGO-score als JSON-FG Feature" ;
+    skos:topConceptOf <http://localhost:9090/register/> ;
+    dcat:keyword "ggo",
+        "json-fg",
+        "json-ld",
+        "ogc-api-features",
+        "score" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo shacl: ;
+            dct:format "text/turtle" ;
+            rdfs:seeAlso <bblocks://ogc.geo.features.feature> ;
+            prof:hasArtifact <https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl> ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <http://localhost:9090/register/build-local/annotated/ggo/features/core/score-feature/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result>,
+        <bblocks://ogc.geo.json-fg.feature> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result>,
+        <bblocks://ogc.geo.json-fg.feature> ;
+    bblocks:hasSourceJsonLdContext <http://localhost:9090/register/_sources/core/score-feature/context.jsonld> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<http://localhost:9090/register/> a skos:ConceptScheme,
+        dcat:Catalog,
+        bblocks:BBlocksRegister ;
+    rdfs:label "Building Blocks - GGO-scorefeatures in JSON-FG voor OGC API Features" ;
+    dct:abstract "JSON-FG- en OGC API Features-profielen die GGO-scoreblokken uit een afzonderlijk register hergebruiken."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:description "Demonstratieregister met een generieke GGO-scorefeature, NO2- en PM10-profielen, een JSON-FG FeatureCollection-respons en JSON-LD-semantiek."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:modified "2026-12-04T14:40:26.131632"^^xsd:dateTime ;
+    owl:imports <https://nielshoffmann.github.io/ggo-register/build/register.json>,
+        <https://opengeospatial.github.io/bblocks/register.json> ;
+    skos:hasTopConcept <bblocks://geonovum-labs.ggo.features.core.score-feature>,
+        <bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-no2>,
+        <bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-pm10> ;
+    skos:prefLabel "Building Blocks - GGO-scorefeatures in JSON-FG voor OGC API Features" ;
+    prof:hasResource [ rdfs:label "This Building Blocks Register in JSON format" ;
+            dct:type "application/json" ;
+            iana:relation linkrel:self ;
+            oa:hasTarget <http://localhost:9090/register/build-local/register.json> ],
+        [ rdfs:label "This Building Blocks Register in RDF Turtle format" ;
+            dct:type "text/turtle" ;
+            iana:relation linkrel:self ;
+            oa:hasTarget <http://localhost:9090/register/build-local/bblocks.ttl> ],
+        [ rdfs:label "This Building Blocks Register in JSON-LD format" ;
+            dct:type "application/ld+json" ;
+            iana:relation linkrel:self ;
+            oa:hasTarget <http://localhost:9090/register/build-local/bblocks.jsonld> ] ;
+    bblocks:hasValidationReport <http://localhost:9090/register/build-local/tests/report.html> .
+
+_:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c a prov:Agent,
+        schema:SoftwareApplication ;
+    rdfs:label "OGC-NA tools" ;
+    dct:hasVersion "0.6.2" ;
+    rdfs:seeAlso <https://github.com/opengeospatial/ogc-na-tools> .
+

@@ -1,0 +1,44 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix geojson: <https://purl.org/geojson/vocab#> .
+@prefix ggo: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix ns1: <http://qudt.org/schema/qudt/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<urn:example:ggo:feature:no2-001> a geojson:Feature ;
+    dct:conformsTo <http://www.opengis.net/spec/json-fg-1/1.0/conf/core>,
+        <http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas> ;
+    dct:temporal "{\"timestamp\":\"2026-12-04T10:30:00Z\"}"^^rdf:JSON ;
+    dct:type "GGO_Score" ;
+    geo:hasGeometry "{\"coordinates\":[[[135659.487,455786.498],[136344.825,455783.883],[136347.743,456562.694],[135662.513,456565.309],[135659.487,455786.498]]],\"type\":\"Polygon\"}"^^rdf:JSON ;
+    geo:hasSpatialReferenceSystem <http://www.opengis.net/def/crs/EPSG/0/28992> ;
+    rdfs:isDefinedBy <https://example.org/schemas/ggo/score-feature> ;
+    ggo:fallbackGeometry "{\"coordinates\":[[[5.105,52.09],[5.115,52.09],[5.115,52.097],[5.105,52.097],[5.105,52.09]]],\"type\":\"Polygon\"}"^^rdf:JSON ;
+    ggo:scoreResult [ ggo:areaType "buiten-centrum" ;
+            ggo:calculatedAt "2026-12-04T11:00:00Z" ;
+            ggo:healthFunction "bescherming" ;
+            ggo:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
+            ggo:method "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule." ;
+            ggo:observations [ ns1:unit <https://qudt.org/vocab/unit/MicroGM-PER-M3> ;
+                    sosa:hasFeatureOfInterest <https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest> ;
+                    sosa:phenomenonTime "2026-12-04T10:30:00Z" ;
+                    sosa:resultTime "2026-12-04T10:35:00Z" ;
+                    ggo:classificationRule "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20" ;
+                    ggo:datastreamId "no2-jaargemiddelde" ;
+                    ggo:datastreamLink <https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream> ;
+                    ggo:observationId "no2-observation-1" ;
+                    ggo:partialScore 8 ;
+                    ggo:staObservationId "no2-observation-1" ;
+                    ggo:staSelfLink <https://example.org/v1.1/Observations(%27no2-observation-1%27)> ] ;
+            ggo:projectAreaId "urn:example:ggo:plangebied:no2-001" ;
+            ggo:qualityLevel "basis" ;
+            ggo:remarks "Niet gebruiken voor besluitvorming." ;
+            ggo:resultType "score" ;
+            ggo:scenario "feature-demo" ;
+            ggo:score 8e+00 ;
+            ggo:sourceData [ ] ;
+            ggo:theme "lucht" ] .
+

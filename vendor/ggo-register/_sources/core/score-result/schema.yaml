@@ -1,0 +1,157 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: GGO-score-resultaat
+description: Resultaat van één GGO-score-indicator voor één plangebied. Scores worden per indicator bepaald; er
+  is geen totaalscore over indicatoren.
+type: object
+additionalProperties: false
+required:
+- indicator
+- resultType
+- theme
+- healthFunction
+- projectAreaId
+- areaType
+- score
+- qualityLevel
+- calculatedAt
+- method
+properties:
+  indicator:
+    type: string
+    minLength: 1
+    description: Volledige identifier van het indicatorspecifieke OGC Block.
+  resultType:
+    const: score
+  theme:
+    type: string
+    minLength: 1
+  healthFunction:
+    enum:
+    - bescherming
+    - bevordering
+  projectAreaId:
+    type: string
+    minLength: 1
+  areaType:
+    type: string
+    enum:
+    - centrum-stedelijk
+    - buiten-centrum
+    - groenstedelijk
+    - centrum-dorps
+    - industrie
+    - bedrijven
+    - kantoren-en-publiek-intensieve-voorzieningen
+    - landelijk-gebied-stedelijk-uitloopgebied
+    - landelijk-gebied-agrarisch
+    - landelijk-gebied-verweving-van-functies
+    - landelijk-gebied-hoofdfunctie-natuur
+  scenario:
+    type: string
+    description: Bijvoorbeeld uitgangssituatie, planvariant A of voorkeursalternatief.
+  score:
+    type: number
+    minimum: 0
+    maximum: 10
+  qualityLevel:
+    enum:
+    - onder-minimum
+    - minimum
+    - tussen-minimum-en-basis
+    - basis
+    - tussen-basis-en-optimum
+    - optimum
+  calculatedAt:
+    type: string
+    format: date-time
+  method:
+    type: string
+    minLength: 1
+  observations:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required:
+      - metric
+      properties:
+        metric:
+          type: string
+        value:
+          oneOf:
+          - type: number
+          - type: integer
+          - type: string
+          - type: boolean
+        unit:
+          type: string
+        class:
+          type: string
+        count:
+          type: integer
+          minimum: 0
+        percentage:
+          type: number
+          minimum: 0
+          maximum: 100
+        observationId:
+          type: string
+          minLength: 1
+          description: Stabiele identificatie van de bronobservatie binnen de berekening.
+        classificationRule:
+          type: string
+          minLength: 1
+          description: Identificatie of verwijzing van de toegepaste rij/regel uit de classificatietabel.
+        partialScore:
+          type: number
+          minimum: 0
+          maximum: 11
+          description: De scoreklasse die de classificatieregel aan deze observatie toekent; 11 is toegestaan als
+            interne bovengrens en wordt in het eindresultaat begrensd op 10.
+        staObservationId:
+          oneOf:
+          - type: string
+          - type: integer
+          description: Exacte @iot.id van de SensorThings Observation.
+        staSelfLink:
+          type: string
+          format: uri
+        phenomenonTime:
+          type: string
+          minLength: 1
+        resultTime:
+          type: string
+          format: date-time
+        datastreamId:
+          oneOf:
+          - type: string
+          - type: integer
+        datastreamLink:
+          type: string
+          minLength: 1
+        featureOfInterestLink:
+          type: string
+          minLength: 1
+        unitDefinition:
+          type: string
+          format: uri
+  sourceData:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required:
+      - title
+      properties:
+        title:
+          type: string
+        uri:
+          type: string
+          format: uri
+        version:
+          type: string
+        retrievedAt:
+          type: string
+          format: date-time
+  remarks:
+    type: string

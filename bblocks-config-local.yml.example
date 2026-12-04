@@ -1,0 +1,4 @@
+# Kopieer naar bblocks-config-local.yml en pas het lokale pad aan.
+# De sleutel moet exact gelijk zijn aan de import-URL in bblocks-config.yaml.
+url-mappings:
+  'https://example.org/ggo-ogc-building-block-register/': '../ggo-ogc-building-block-register/'

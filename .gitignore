@@ -1,5 +1,5 @@
-build-local/
-.idea/
+build/
+_site/
 bblocks-config-local.yml
-bblocks-config-local.yaml
-.volumes
+__pycache__/
+*.pyc

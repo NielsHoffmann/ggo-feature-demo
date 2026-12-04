@@ -1,0 +1,7 @@
+examples:
+- title: Synthetisch generiek GGO-scorefeature in JSON-FG
+  content: JSON-FG Feature met RD New-geometrie in place, WGS 84-fallback in geometry,
+    tijd, featuretype, schema en een generiek GGO-score-resultaat.
+  snippets:
+  - language: json
+    ref: example.json

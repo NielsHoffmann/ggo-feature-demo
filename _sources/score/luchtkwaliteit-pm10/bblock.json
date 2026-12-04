@@ -1,0 +1,22 @@
+{
+  "name": "Luchtkwaliteit – PM10 als JSON-FG Feature",
+  "abstract": "JSON-FG/OGC API Feature met het geïmporteerde GGO-scoreblok Luchtkwaliteit – PM10.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-03T08:32:26+01:00",
+  "itemClass": "schema",
+  "version": "0.3",
+  "dateOfLastChange": "2026-12-04",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "json-fg",
+    "ogc-api-features",
+    "score",
+    "lucht",
+    "json-ld"
+  ],
+  "isProfileOf": [
+    "geonovum-labs.ggo.features.core.score-feature",
+    "geonovum-labs.ggo.score.luchtkwaliteit-pm10"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "@context": {
+    "indicator": "https://data.provincie-utrecht.nl/def/ggo#indicator",
+    "resultType": "https://data.provincie-utrecht.nl/def/ggo#resultType",
+    "theme": "https://data.provincie-utrecht.nl/def/ggo#theme",
+    "healthFunction": "https://data.provincie-utrecht.nl/def/ggo#healthFunction",
+    "projectAreaId": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId",
+    "areaType": "https://data.provincie-utrecht.nl/def/ggo#areaType",
+    "scenario": "https://data.provincie-utrecht.nl/def/ggo#scenario",
+    "score": "https://data.provincie-utrecht.nl/def/ggo#score",
+    "qualityLevel": "https://data.provincie-utrecht.nl/def/ggo#qualityLevel",
+    "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
+    "method": "https://data.provincie-utrecht.nl/def/ggo#method",
+    "observations": "https://data.provincie-utrecht.nl/def/ggo#observations",
+    "sourceData": "https://data.provincie-utrecht.nl/def/ggo#sourceData",
+    "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks"
+  }
+}

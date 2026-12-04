@@ -1,0 +1,41 @@
+{
+  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
+  "resultType": "score",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "urn:example:ggo:plangebied:pm10-001",
+  "areaType": "groenstedelijk",
+  "score": 8.0,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
+  "observations": [
+    {
+      "observationId": "pm10-observation-1",
+      "staObservationId": "pm10-observation-1",
+      "staSelfLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "datastreamId": "pm10-jaargemiddelde",
+      "datastreamLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream",
+      "featureOfInterestLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest",
+      "metric": "jaargemiddelde PM10",
+      "value": 15.2,
+      "unit": "µg/m³",
+      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+      "class": "15-20",
+      "count": 1,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-15-20",
+      "partialScore": 8
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ],
+  "scenario": "feature-demo",
+  "remarks": "Niet gebruiken voor besluitvorming."
+}

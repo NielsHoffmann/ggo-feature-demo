@@ -1,0 +1,7 @@
+examples:
+- title: Synthetische PM10-scorefeature in JSON-FG
+  content: JSON-FG 1.0-voorbeeld voor schema-validatie en semantische uplift; niet
+    voor besluitvorming.
+  snippets:
+  - language: json
+    ref: example.json
