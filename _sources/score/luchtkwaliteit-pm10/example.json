@@ -1,39 +1,39 @@
 {
   "type": "Feature",
-  "id": "urn:example:ggo:feature:pm10-001",
+  "id": "https://example.org/ggo/features/pm10-dwelling-score-001",
   "conformsTo": [
     "http://www.opengis.net/spec/json-fg-1/1.0/conf/core",
     "http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"
   ],
-  "featureType": "GGO_PM10Score",
-  "featureSchema": "https://example.org/schemas/ggo/luchtkwaliteit-pm10-score-feature",
   "time": {
-    "timestamp": "2026-12-04T10:30:00Z"
+    "interval": [
+      "2025-01-01T00:00:00Z",
+      "2025-12-31T23:59:59Z"
+    ]
   },
-  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
   "place": {
     "type": "Polygon",
     "coordinates": [
       [
         [
-          136549.601,
-          455560.599
+          135000,
+          455000
         ],
         [
-          137097.896,
-          455558.597
+          136000,
+          455000
         ],
         [
-          137100.697,
-          456337.408
+          136000,
+          456000
         ],
         [
-          136552.488,
-          456339.41
+          135000,
+          456000
         ],
         [
-          136549.601,
-          455560.599
+          135000,
+          455000
         ]
       ]
     ]
@@ -43,67 +43,91 @@
     "coordinates": [
       [
         [
-          5.118,
-          52.088
+          5.12,
+          52.09
         ],
         [
-          5.126,
-          52.088
+          5.135,
+          52.09
         ],
         [
-          5.126,
-          52.095
+          5.135,
+          52.099
         ],
         [
-          5.118,
-          52.095
+          5.12,
+          52.099
         ],
         [
-          5.118,
-          52.088
+          5.12,
+          52.09
         ]
       ]
     ]
   },
+  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
+  "featureType": [
+    "https://data.geonovum.nl/def/ggo/PM10DwellingWeightedScoreFeature"
+  ],
+  "featureSchema": "https://nielshoffmann.github.io/ggo-feature-demo/build/annotated/unstable/score/luchtkwaliteit-pm10/schema.json",
   "properties": {
-    "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
-    "resultType": "score",
-    "theme": "lucht",
-    "healthFunction": "bescherming",
-    "projectAreaId": "urn:example:ggo:plangebied:pm10-001",
-    "areaType": "groenstedelijk",
-    "score": 8.0,
-    "qualityLevel": "basis",
-    "calculatedAt": "2026-12-04T11:00:00Z",
-    "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
-    "observations": [
-      {
-        "observationId": "pm10-observation-1",
-        "staObservationId": "pm10-observation-1",
-        "staSelfLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)",
-        "phenomenonTime": "2026-12-04T10:30:00Z",
-        "resultTime": "2026-12-04T10:35:00Z",
-        "datastreamId": "pm10-jaargemiddelde",
-        "datastreamLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream",
-        "featureOfInterestLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest",
-        "metric": "jaargemiddelde PM10",
-        "value": 15.2,
-        "unit": "µg/m³",
-        "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
-        "class": "15-20",
-        "count": 1,
-        "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-15-20",
-        "partialScore": 8
-      }
-    ],
-    "sourceData": [
-      {
-        "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
-        "version": "0.4",
-        "retrievedAt": "2026-12-04T11:00:00Z"
-      }
-    ],
-    "scenario": "feature-demo",
-    "remarks": "Niet gebruiken voor besluitvorming."
+    "indicatorId": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
+    "indicator": "Luchtkwaliteit PM10",
+    "method": "demo",
+    "areaId": "demo-area-utrecht-002",
+    "areaType": "buiten-centrum",
+    "observationBasis": "dwelling-count-per-concentration-contour",
+    "score": 8.8235294118,
+    "qualityLevel": "basiskwaliteit",
+    "dwellingDistribution": {
+      "totalDwellingCount": 100,
+      "classifiedDwellingCount": 100,
+      "unclassifiedDwellingCount": 0,
+      "classes": [
+        {
+          "classId": "pm10-demo-lower",
+          "maximumExclusive": 15,
+          "unit": "µg/m³",
+          "categoryWeight": 3,
+          "dwellingCount": 60,
+          "share": 0.6,
+          "sourceObservationIds": [
+            "sta:pm10-contour-demo-001"
+          ]
+        },
+        {
+          "classId": "pm10-demo-upper",
+          "minimumInclusive": 15,
+          "unit": "µg/m³",
+          "categoryWeight": 4,
+          "dwellingCount": 40,
+          "share": 0.4,
+          "sourceObservationIds": [
+            "sta:pm10-contour-demo-002"
+          ]
+        }
+      ]
+    },
+    "calculation": {
+      "weightedSum": 340,
+      "weightedExposureFactor": 3.4,
+      "inversePartialScore": 0.2941176471,
+      "profileReferenceFactor": 0.2,
+      "normalizationFactor": 6,
+      "scoreBeforeClamp": 8.8235294118,
+      "clampMinimum": 0,
+      "clampMaximum": 10,
+      "parameterStatus": "illustrative",
+      "formula": "score = clamp((1 / (Σ(dwellingCount × categoryWeight) / totalDwellingCount)) / profileReferenceFactor × 6, 0, 10)"
+    },
+    "provenance": {
+      "generatedAt": "2026-12-08T14:00:00Z",
+      "sourceObservationIds": [
+        "sta:pm10-contour-demo-001",
+        "sta:pm10-contour-demo-002"
+      ],
+      "dwellingDataset": "https://example.org/datasets/synthetic-dwellings",
+      "note": "PM10 weights and profile parameter are illustrative and not a normative GGO table."
+    }
   }
 }

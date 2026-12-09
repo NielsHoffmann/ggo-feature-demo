@@ -1,0 +1,62 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "ggo": "https://data.geonovum.nl/def/ggo/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "dct": "http://purl.org/dc/terms/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "id": "@id",
+    "type": "@type",
+    "Feature": "geo:Feature",
+    "FeatureCollection": "geo:FeatureCollection",
+    "place": {
+      "@id": "ggo:primaryGeometry",
+      "@type": "@json"
+    },
+    "geometry": {
+      "@id": "geo:hasGeometry",
+      "@type": "@json"
+    },
+    "coordRefSys": {
+      "@id": "ggo:coordinateReferenceSystem",
+      "@type": "@id"
+    },
+    "time": {
+      "@id": "dct:temporal",
+      "@type": "@json"
+    },
+    "featureType": {
+      "@id": "dct:type",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "featureSchema": {
+      "@id": "dct:conformsTo",
+      "@type": "@id"
+    },
+    "properties": {
+      "@id": "ggo:scoreResult",
+      "@type": "@json"
+    },
+    "score": {
+      "@id": "ggo:score",
+      "@type": "xsd:decimal"
+    },
+    "qualityLevel": {
+      "@id": "ggo:qualityLevel"
+    },
+    "dwellingDistribution": {
+      "@id": "ggo:dwellingDistribution",
+      "@type": "@json"
+    },
+    "calculation": {
+      "@id": "ggo:calculation",
+      "@type": "@json"
+    },
+    "provenance": {
+      "@id": "prov:wasDerivedFrom",
+      "@type": "@json"
+    }
+  }
+}

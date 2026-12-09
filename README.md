@@ -1,58 +1,68 @@
-# GGO-scorefeatures in JSON-FG — tweede OGC Building Blocks-register
+# GGO JSON-FG Feature Demo Register v0.4.0
 
-Release 0.3 importeert de SensorThings-herleidbare scoreblokken uit GGO-register 0.4 en combineert ze met **JSON-FG 1.0**, OGC API Features en semantische annotatie.
+This register is the JSON-FG companion to the dwelling-weighted GGO indicator
+register. It addresses the gap where the indicator register contained the
+calculation chain but no concrete JSON-FG delivery example.
 
-## Building blocks
+## Included Building Blocks
 
-| Identifier | Doel |
+| Identifier | Purpose |
 |---|---|
-| `geonovum-labs.ggo.features.core.score-feature` | Generieke JSON-FG Feature met een GGO-score-resultaat |
-| `geonovum-labs.ggo.features.score.luchtkwaliteit-no2` | JSON-FG-profiel voor de NO₂-indicator |
-| `geonovum-labs.ggo.features.score.luchtkwaliteit-pm10` | JSON-FG-profiel voor de PM10-indicator |
-| `geonovum-labs.ggo.features.api.score-feature-collection` | JSON-FG FeatureCollection voor een OGC API Features items-respons |
+| `geonovum-labs.ggo.features.core.dwelling-weighted-score-feature` | Generic JSON-FG Feature whose `properties` are a `geonovum-labs.ggo.core.dwelling-weighted-score-result`. |
+| `geonovum-labs.ggo.features.score.luchtkwaliteit-no2` | NO2 JSON-FG profile using the imported dwelling-weighted NO2 score. |
+| `geonovum-labs.ggo.features.score.luchtkwaliteit-pm10` | PM10 JSON-FG profile; its included values remain explicitly illustrative until the PM10 weights are fixed. |
+| `geonovum-labs.ggo.features.api.dwelling-weighted-score-feature-collection` | OGC API Features / JSON-FG FeatureCollection for the score features. |
 
-## Prefix en imports
+## Reproducible NO2 example
 
-Het register gebruikt `identifier-prefix: geonovum-labs.ggo.features.` en verwijst naar `geonovum-labs.ggo.core.score-result` en de twee indicatorspecifieke scoreblokken. Stel de gepubliceerde import-URL in met:
+The example uses 100 synthetic dwellings distributed over four concentration
+classes. It carries the exact intermediate values from the indicator result into
+`Feature.properties`:
 
-```bash
-python configure-import.py https://jouw-host/pad/build/register.json
+```text
+weightedSum = 25×3 + 25×3.16 + 25×3.75 + 25×5 = 372.75
+weightedExposureFactor = 372.75 / 100 = 3.7275
+inversePartialScore = 1 / 3.7275 = 0.2682763246
+score = min(10, inversePartialScore / 0.2 × 6) = 8.0482897384
 ```
 
-## JSON-FG-profiel
+The profile reference factor `0.2` is marked `illustrative`; it is not presented
+as a formally adopted GGO parameter.
 
-De voorbeelden volgen JSON-FG 1.0:
+## Configure the indicator-register import
 
-- `conformsTo` op het rootobject;
-- `place` in RD New (EPSG:28992);
-- `geometry` als WGS 84-fallback voor GeoJSON-clients;
-- `coordRefSys`, `time`, `featureType` en `featureSchema`;
-- mediatype `application/vnd.ogc.fg+json` voor de items-respons.
-
-De schema's refereren aan de normatieve OGC JSON-FG-schema's op `https://schemas.opengis.net/json-fg/`. De compacte fixtures onder `vendor/json-fg/` zijn uitsluitend bedoeld voor deterministische lokale validatie.
-
-## Semantische annotatie
-
-De JSON-LD-context koppelt de JSON-FG-leden aan GeoSPARQL, Dublin Core, PROV-O en de GGO-vocabulaire. `place` is de primaire geometrie; `geometry` wordt als fallbackgeometrie onderscheiden.
-
-## Reproduceerbare SensorThings-keten
-
-De voorbeelden onder `properties.observations` bevatten nu `staObservationId`, self-link, `phenomenonTime`, `resultTime`, Datastream- en FeatureOfInterest-links, classificatieregel en deelscore. Onder `integration/sensorthings-chain/` staan de vier stappen van Observation tot JSON-FG Feature.
-
-## Voorbeelddata
-
-Alle geometrieën, concentraties, scores, bronvermeldingen en identifiers zijn synthetisch en niet geschikt voor besluitvorming. De `featureSchema`-URL's onder `example.org` zijn placeholders; vervang ze na publicatie door de echte schema-URL's.
-
-## Valideren
+The default import is a placeholder. Point it to the published `register.json`
+of the indicator register and set the public base URL for this feature register:
 
 ```bash
-python -m pip install -r requirements.txt
+python configure-register.py \
+  --indicator-register https://your.example/ggo/build/register.json \
+  --base-url https://your.example/ggo-feature-demo
+```
+
+## Validate locally
+
+```bash
+python -m pip install -r requirements-validation.txt
 python validate.py
 ```
 
-## Ontwerpbronnen
+The validator checks metadata field names required by the current OGC Building
+Blocks postprocessor, JSON/YAML syntax, schema structure, local example schemas,
+the NO2 arithmetic, reference integrity, negative fixtures, and ZIP-ready file
+layout. The final publication check remains a build with the official OGC
+Building Blocks postprocessor after the real import URL is configured.
 
-- [OGC Features and Geometries JSON 1.0](https://docs.ogc.org/is/21-045r1/21-045r1.html)
-- [Normatieve JSON-FG-schema's](https://schemas.opengis.net/json-fg/)
-- [OGC Building Blocks — schemahergebruik en profilering](https://ogcincubator.github.io/bblocks-docs/create/schema)
-- [OGC Building Blocks — semantic uplift](https://ogcincubator.github.io/bblocks-docs/create/semantic-uplift)
+## JSON-FG representation
+
+Each score feature contains:
+
+- `type: Feature` and a stable `id`;
+- JSON-FG conformance declarations;
+- `place` in EPSG:28992 and a WGS 84 `geometry` fallback;
+- `coordRefSys`, `time`, `featureType`, and `featureSchema`;
+- the complete imported dwelling-weighted score result directly in `properties`;
+- provenance links to the SensorThings contour observations and the dwelling dataset.
+
+All geometries, dwelling counts, observations, and score values in this package
+are synthetic demonstration data.

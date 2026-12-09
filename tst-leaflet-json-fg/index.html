@@ -1,20 +1,34 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <meta charset="utf-8">
   <title>JSON-LD UI Utils — Leaflet Plugin Demo</title>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@opengeospatial/jsonld-ui-utils@latest/dist/jsonld-ui-utils.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@opengeospatial/jsonld-ui-utils@latest/dist/jsonld-ui-utils.css" />
   <style>
-    body { margin: 0; font-family: sans-serif; }
-    #map { height: 100vh; }
-    .jsonld-popup { max-height: 300px; overflow-y: scroll; }
+    body {
+      margin: 0;
+      font-family: sans-serif;
+    }
+
+    #map {
+      height: 100vh;
+    }
+
+    .jsonld-popup {
+      max-height: 300px;
+      overflow-y: scroll;
+    }
   </style>
 </head>
+
 <body>
   <div id="map"></div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@opengeospatial/jsonld-ui-utils@latest/dist/jsonld-ui-utils-leaflet.min.js"></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/@opengeospatial/jsonld-ui-utils@latest/dist/jsonld-ui-utils-leaflet.min.js"></script>
   <script>
     const CONTEXT = 'https://ogcincubator.github.io/bblocks-examples/build/annotated/bbr/examples/observation/vectorObservationFeature/context.jsonld';
 
@@ -22,104 +36,117 @@
       type: 'FeatureCollection',
       features: [
         {
-  "type": "Feature",
-  "id": "urn:example:ggo:feature:no2-001",
-  "conformsTo": [
-    "http://www.opengis.net/spec/json-fg-1/1.0/conf/core",
-    "http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"
-  ],
-  "featureType": "GGO_NO2Score",
-  "featureSchema": "https://example.org/schemas/ggo/luchtkwaliteit-no2-score-feature",
-  "time": {
-    "timestamp": "2026-12-03T07:32:26Z"
-  },
-  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
-  "place": {
-    "type": "Polygon",
-    "coordinates": [
-      [
-        [
-          135659.487,
-          455786.498
-        ],
-        [
-          136344.825,
-          455783.883
-        ],
-        [
-          136347.743,
-          456562.694
-        ],
-        [
-          135662.513,
-          456565.309
-        ],
-        [
-          135659.487,
-          455786.498
-        ]
-      ]
-    ]
-  },
-  "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-      [
-        [
-          5.105,
-          52.09
-        ],
-        [
-          5.115,
-          52.09
-        ],
-        [
-          5.115,
-          52.097
-        ],
-        [
-          5.105,
-          52.097
-        ],
-        [
-          5.105,
-          52.09
-        ]
-      ]
-    ]
-  },
-  "properties": {
-    "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
-    "resultType": "score",
-    "theme": "lucht",
-    "healthFunction": "bescherming",
-    "projectAreaId": "urn:example:ggo:plangebied:no2-001",
-    "areaType": "buiten-centrum",
-    "scenario": "voorbeeldvariant",
-    "score": 8,
-    "qualityLevel": "basis",
-    "calculatedAt": "2026-12-03T08:32:26+01:00",
-    "method": "Synthetisch demonstratievoorbeeld; geen vastgesteld GGO-rekenresultaat.",
-    "observations": [
-      {
-        "metric": "jaargemiddelde NO₂",
-        "value": 18.5,
-        "unit": "µg/m³",
-        "class": "fictieve-voorbeeldklasse"
-      }
-    ],
-    "sourceData": [
-      {
-        "title": "Synthetische voorbeelddata voor schema-validatie",
-        "version": "0.1",
-        "retrievedAt": "2026-12-03T08:32:26+01:00"
-      }
-    ],
-    "remarks": "Niet gebruiken voor besluitvorming."
-  }
-},
+          "type": "Feature",
+          "id": "urn:example:ggo:feature:no2-001",
+          "conformsTo": [
+            "http://www.opengis.net/spec/json-fg-1/1.0/conf/core",
+            "http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"
+          ],
+          "featureType": "GGO_NO2Score",
+          "featureSchema": "https://example.org/schemas/ggo/luchtkwaliteit-no2-score-feature",
+          "time": {
+            "timestamp": "2026-12-04T10:30:00Z"
+          },
+          "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
+          "place": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  135659.487,
+                  455786.498
+                ],
+                [
+                  136344.825,
+                  455783.883
+                ],
+                [
+                  136347.743,
+                  456562.694
+                ],
+                [
+                  135662.513,
+                  456565.309
+                ],
+                [
+                  135659.487,
+                  455786.498
+                ]
+              ]
+            ]
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  5.105,
+                  52.09
+                ],
+                [
+                  5.115,
+                  52.09
+                ],
+                [
+                  5.115,
+                  52.097
+                ],
+                [
+                  5.105,
+                  52.097
+                ],
+                [
+                  5.105,
+                  52.09
+                ]
+              ]
+            ]
+          },
+          "properties": {
+            "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+            "resultType": "score",
+            "theme": "lucht",
+            "healthFunction": "bescherming",
+            "projectAreaId": "urn:example:ggo:plangebied:no2-001",
+            "areaType": "buiten-centrum",
+            "score": 8.0,
+            "qualityLevel": "basis",
+            "calculatedAt": "2026-12-04T11:00:00Z",
+            "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
+            "observations": [
+              {
+                "observationId": "no2-observation-1",
+                "staObservationId": "no2-observation-1",
+                "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
+                "phenomenonTime": "2026-12-04T10:30:00Z",
+                "resultTime": "2026-12-04T10:35:00Z",
+                "datastreamId": "no2-jaargemiddelde",
+                "datastreamLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream",
+                "featureOfInterestLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest",
+                "metric": "jaargemiddelde NO₂",
+                "value": 18.5,
+                "unit": "µg/m³",
+                "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+                "class": "10-20",
+                "count": 1,
+                "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
+                "partialScore": 8
+              }
+            ],
+            "sourceData": [
+              {
+                "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+                "version": "0.4",
+                "retrievedAt": "2026-12-04T11:00:00Z"
+              }
+            ],
+            "scenario": "feature-demo",
+            "remarks": "Niet gebruiken voor besluitvorming."
+          }
+        }
+        ,
 
-        
+
       ],
     };
 
@@ -138,8 +165,9 @@
     }).then(layer => {
       layer.addTo(map);
       const bounds = layer.getBounds();
-      if (bounds.isValid()) map.fitBounds(bounds, {padding: [40, 40]});
+      if (bounds.isValid()) map.fitBounds(bounds, { padding: [40, 40] });
     });
   </script>
 </body>
+
 </html>

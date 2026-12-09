@@ -1,0 +1,79 @@
+{
+  "type": "Feature",
+  "id": "https://example.org/ggo/features/no2-dwelling-score-001",
+  "conformsTo": [
+    "http://www.opengis.net/spec/json-fg-1/1.0/conf/core",
+    "http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"
+  ],
+  "time": {
+    "interval": [
+      "2025-01-01T00:00:00Z",
+      "2025-12-31T23:59:59Z"
+    ]
+  },
+  "place": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          135000,
+          455000
+        ],
+        [
+          136000,
+          455000
+        ],
+        [
+          136000,
+          456000
+        ],
+        [
+          135000,
+          456000
+        ],
+        [
+          135000,
+          455000
+        ]
+      ]
+    ]
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          5.12,
+          52.09
+        ],
+        [
+          5.135,
+          52.09
+        ],
+        [
+          5.135,
+          52.099
+        ],
+        [
+          5.12,
+          52.099
+        ],
+        [
+          5.12,
+          52.09
+        ]
+      ]
+    ]
+  },
+  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
+  "featureType": [
+    "https://data.geonovum.nl/def/ggo/NO2DwellingWeightedScoreFeature"
+  ],
+  "featureSchema": "https://nielshoffmann.github.io/ggo-feature-demo/build/annotated/unstable/score/luchtkwaliteit-no2/schema.json",
+  "properties": {
+    "indicatorId": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+    "value": 18.5,
+    "unit": "µg/m³",
+    "score": 8
+  }
+}

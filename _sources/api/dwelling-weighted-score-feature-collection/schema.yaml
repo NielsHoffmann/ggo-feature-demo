@@ -1,0 +1,44 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://nielshoffmann.github.io/ggo-feature-demo/schema/api/dwelling-weighted-score-feature-collection
+allOf:
+  - $ref: https://schemas.opengis.net/json-fg/featurecollection.json
+  - type: object
+    required: [type, conformsTo, timeStamp, numberMatched, numberReturned, links, features]
+    properties:
+      type:
+        const: FeatureCollection
+      conformsTo:
+        type: array
+        uniqueItems: true
+        allOf:
+          - contains:
+              const: http://www.opengis.net/spec/json-fg-1/1.0/conf/core
+          - contains:
+              const: http://www.opengis.net/spec/json-fg-1/1.0/conf/api
+      coordRefSys:
+        const: http://www.opengis.net/def/crs/EPSG/0/28992
+      timeStamp:
+        type: string
+        format: date-time
+      numberMatched:
+        type: integer
+        minimum: 0
+      numberReturned:
+        type: integer
+        minimum: 0
+      links:
+        type: array
+        items:
+          type: object
+          required: [href, rel]
+          properties:
+            href: {type: string, format: uri}
+            rel: {type: string}
+            type: {type: string}
+            title: {type: string}
+      features:
+        type: array
+        items:
+          oneOf:
+            - $ref: bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-no2
+            - $ref: bblocks://geonovum-labs.ggo.features.score.luchtkwaliteit-pm10

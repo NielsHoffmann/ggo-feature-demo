@@ -1,0 +1,52 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://nielshoffmann.github.io/ggo-feature-demo/schema/core/dwelling-weighted-score-feature
+allOf:
+  - $ref: https://schemas.opengis.net/json-fg/feature.json
+  - type: object
+    required:
+      - type
+      - id
+      - conformsTo
+      - time
+      - place
+      - geometry
+      - coordRefSys
+      - featureType
+      - featureSchema
+      - properties
+    properties:
+      type:
+        const: Feature
+      id:
+        type: string
+        format: uri
+      conformsTo:
+        type: array
+        minItems: 2
+        uniqueItems: true
+        contains:
+          const: http://www.opengis.net/spec/json-fg-1/1.0/conf/core
+      coordRefSys:
+        const: http://www.opengis.net/def/crs/EPSG/0/28992
+      time:
+        type: object
+        required: [interval]
+        properties:
+          interval:
+            type: array
+            minItems: 2
+            maxItems: 2
+            items:
+              type: [string, 'null']
+      featureType:
+        type: array
+        minItems: 1
+        uniqueItems: true
+        items:
+          type: string
+          format: uri
+      featureSchema:
+        type: string
+        format: uri
+      properties:
+        $ref: bblocks://geonovum-labs.ggo.core.dwelling-weighted-score-result

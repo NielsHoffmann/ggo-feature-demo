@@ -1,11 +1,21 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Luchtkwaliteit – PM10 als JSON-FG Feature
-description: Verbindt een JSON-FG Feature met het geïmporteerde indicatorschema geonovum-labs.ggo.score.luchtkwaliteit-pm10.
+$id: https://nielshoffmann.github.io/ggo-feature-demo/schema/score/luchtkwaliteit-pm10
 allOf:
-- $ref: bblocks://geonovum-labs.ggo.features.core.score-feature
-- type: object
-  properties:
-    featureType:
-      const: GGO_PM10Score
+  - $ref: bblocks://geonovum-labs.ggo.features.core.dwelling-weighted-score-feature
+  - type: object
     properties:
-      $ref: bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10
+      featureType:
+        contains:
+          const: https://data.geonovum.nl/def/ggo/PM10DwellingWeightedScoreFeature
+      featureSchema:
+        pattern: /score/luchtkwaliteit-pm10/schema\.json$
+      properties:
+        allOf:
+          - $ref: bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10
+          - type: object
+            required: [indicatorId, observationBasis, dwellingDistribution, calculation, provenance]
+            properties:
+              indicatorId:
+                const: geonovum-labs.ggo.score.luchtkwaliteit-pm10
+              observationBasis:
+                const: dwelling-count-per-concentration-contour

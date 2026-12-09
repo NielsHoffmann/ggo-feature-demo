@@ -1,7 +1,8 @@
 examples:
-- title: Synthetische NO₂-scorefeature in JSON-FG
-  content: JSON-FG 1.0-voorbeeld voor schema-validatie en semantische uplift; niet
-    voor besluitvorming.
-  snippets:
-  - language: json
-    ref: example.json
+  - title: Reproducible NO2 JSON-FG feature
+    content: >-
+      Synthetic JSON-FG example aligned with the dwelling-weighted indicator
+      result. Values marked illustrative are not normative GGO parameters.
+    snippets:
+      - language: json
+        ref: example.json

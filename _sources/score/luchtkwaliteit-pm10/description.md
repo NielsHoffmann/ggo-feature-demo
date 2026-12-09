@@ -1,5 +1,3 @@
-# Luchtkwaliteit – PM10 als JSON-FG Feature
+# Dwelling-weighted PM10 score feature
 
-Dit blok profileert `geonovum-labs.ggo.features.core.score-feature` en specialiseert `properties` met `geonovum-labs.ggo.score.luchtkwaliteit-pm10`.
-
-Het voorbeeld bevat naast het GGO-resultaat een native RD New-polygoon in `place`, een WGS 84-fallback in `geometry`, `time`, `featureType` en `featureSchema`. Alle waarden en geometrieën zijn synthetisch.
+This block keeps the original feature-demo coverage for PM10 and aligns its structure with the new dwelling-weighted result. The class weights and profile factor in the example are deliberately marked `illustrative`; they must not be interpreted as adopted GGO parameters.

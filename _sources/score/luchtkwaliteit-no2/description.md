@@ -1,5 +1,3 @@
-# Luchtkwaliteit – NO₂ als JSON-FG Feature
+# Dwelling-weighted NO2 score feature
 
-Dit blok profileert `geonovum-labs.ggo.features.core.score-feature` en specialiseert `properties` met `geonovum-labs.ggo.score.luchtkwaliteit-no2`.
-
-Het voorbeeld bevat naast het GGO-resultaat een native RD New-polygoon in `place`, een WGS 84-fallback in `geometry`, `time`, `featureType` en `featureSchema`. Alle waarden en geometrieën zijn synthetisch.
+The example preserves all twelve concentration classes, including zero-count classes, so the calculation table is auditable. The four non-zero classes reproduce `weightedSum = 372.75`, `inversePartialScore = 0.2682763246`, and score `8.0482897384`. SensorThings observation identifiers are retained in each class and in provenance.

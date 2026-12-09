@@ -1,39 +1,39 @@
 {
   "type": "Feature",
-  "id": "urn:example:ggo:feature:no2-001",
+  "id": "https://example.org/ggo/features/no2-dwelling-score-001",
   "conformsTo": [
     "http://www.opengis.net/spec/json-fg-1/1.0/conf/core",
     "http://www.opengis.net/spec/json-fg-1/1.0/conf/types-schemas"
   ],
-  "featureType": "GGO_NO2Score",
-  "featureSchema": "https://example.org/schemas/ggo/luchtkwaliteit-no2-score-feature",
   "time": {
-    "timestamp": "2026-12-04T10:30:00Z"
+    "interval": [
+      "2025-01-01T00:00:00Z",
+      "2025-12-31T23:59:59Z"
+    ]
   },
-  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
   "place": {
     "type": "Polygon",
     "coordinates": [
       [
         [
-          135659.487,
-          455786.498
+          135000,
+          455000
         ],
         [
-          136344.825,
-          455783.883
+          136000,
+          455000
         ],
         [
-          136347.743,
-          456562.694
+          136000,
+          456000
         ],
         [
-          135662.513,
-          456565.309
+          135000,
+          456000
         ],
         [
-          135659.487,
-          455786.498
+          135000,
+          455000
         ]
       ]
     ]
@@ -43,67 +43,198 @@
     "coordinates": [
       [
         [
-          5.105,
+          5.12,
           52.09
         ],
         [
-          5.115,
+          5.135,
           52.09
         ],
         [
-          5.115,
-          52.097
+          5.135,
+          52.099
         ],
         [
-          5.105,
-          52.097
+          5.12,
+          52.099
         ],
         [
-          5.105,
+          5.12,
           52.09
         ]
       ]
     ]
   },
+  "coordRefSys": "http://www.opengis.net/def/crs/EPSG/0/28992",
+  "featureType": [
+    "https://data.geonovum.nl/def/ggo/NO2DwellingWeightedScoreFeature"
+  ],
+  "featureSchema": "https://nielshoffmann.github.io/ggo-feature-demo/build/annotated/unstable/score/luchtkwaliteit-no2/schema.json",
   "properties": {
-    "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
-    "resultType": "score",
-    "theme": "lucht",
-    "healthFunction": "bescherming",
-    "projectAreaId": "urn:example:ggo:plangebied:no2-001",
+    "indicatorId": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+    "indicator": "Luchtkwaliteit NO2",
+    "method": "SRM2",
+    "areaId": "demo-area-utrecht-001",
     "areaType": "buiten-centrum",
-    "score": 8.0,
-    "qualityLevel": "basis",
-    "calculatedAt": "2026-12-04T11:00:00Z",
-    "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
-    "observations": [
-      {
-        "observationId": "no2-observation-1",
-        "staObservationId": "no2-observation-1",
-        "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
-        "phenomenonTime": "2026-12-04T10:30:00Z",
-        "resultTime": "2026-12-04T10:35:00Z",
-        "datastreamId": "no2-jaargemiddelde",
-        "datastreamLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream",
-        "featureOfInterestLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest",
-        "metric": "jaargemiddelde NO₂",
-        "value": 18.5,
-        "unit": "µg/m³",
-        "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
-        "class": "10-20",
-        "count": 1,
-        "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
-        "partialScore": 8
-      }
-    ],
-    "sourceData": [
-      {
-        "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
-        "version": "0.4",
-        "retrievedAt": "2026-12-04T11:00:00Z"
-      }
-    ],
-    "scenario": "feature-demo",
-    "remarks": "Niet gebruiken voor besluitvorming."
+    "observationBasis": "dwelling-count-per-concentration-contour",
+    "score": 8.0482897384,
+    "qualityLevel": "basiskwaliteit",
+    "dwellingDistribution": {
+      "totalDwellingCount": 100,
+      "classifiedDwellingCount": 100,
+      "unclassifiedDwellingCount": 0,
+      "classes": [
+        {
+          "classId": "no2-lt-10",
+          "unit": "µg/m³",
+          "categoryWeight": 3.0,
+          "dwellingCount": 25,
+          "share": 0.25,
+          "sourceObservationIds": [
+            "sta:no2-contour-001"
+          ],
+          "maximumExclusive": 10
+        },
+        {
+          "classId": "no2-10-12",
+          "unit": "µg/m³",
+          "categoryWeight": 3.0,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 10,
+          "maximumExclusive": 12
+        },
+        {
+          "classId": "no2-12-14",
+          "unit": "µg/m³",
+          "categoryWeight": 3.16,
+          "dwellingCount": 25,
+          "share": 0.25,
+          "sourceObservationIds": [
+            "sta:no2-contour-002"
+          ],
+          "minimumInclusive": 12,
+          "maximumExclusive": 14
+        },
+        {
+          "classId": "no2-14-16",
+          "unit": "µg/m³",
+          "categoryWeight": 3.41,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 14,
+          "maximumExclusive": 16
+        },
+        {
+          "classId": "no2-16-18",
+          "unit": "µg/m³",
+          "categoryWeight": 3.75,
+          "dwellingCount": 25,
+          "share": 0.25,
+          "sourceObservationIds": [
+            "sta:no2-contour-003"
+          ],
+          "minimumInclusive": 16,
+          "maximumExclusive": 18
+        },
+        {
+          "classId": "no2-18-20",
+          "unit": "µg/m³",
+          "categoryWeight": 4.29,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 18,
+          "maximumExclusive": 20
+        },
+        {
+          "classId": "no2-20-22",
+          "unit": "µg/m³",
+          "categoryWeight": 5.0,
+          "dwellingCount": 25,
+          "share": 0.25,
+          "sourceObservationIds": [
+            "sta:no2-contour-004"
+          ],
+          "minimumInclusive": 20,
+          "maximumExclusive": 22
+        },
+        {
+          "classId": "no2-22-24",
+          "unit": "µg/m³",
+          "categoryWeight": 6.0,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 22,
+          "maximumExclusive": 24
+        },
+        {
+          "classId": "no2-24-26",
+          "unit": "µg/m³",
+          "categoryWeight": 7.5,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 24,
+          "maximumExclusive": 26
+        },
+        {
+          "classId": "no2-26-28",
+          "unit": "µg/m³",
+          "categoryWeight": 10.0,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 26,
+          "maximumExclusive": 28
+        },
+        {
+          "classId": "no2-28-32",
+          "unit": "µg/m³",
+          "categoryWeight": 15.0,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 28,
+          "maximumExclusive": 32
+        },
+        {
+          "classId": "no2-gt-32",
+          "unit": "µg/m³",
+          "categoryWeight": 30.0,
+          "dwellingCount": 0,
+          "share": 0.0,
+          "sourceObservationIds": [],
+          "minimumInclusive": 32
+        }
+      ]
+    },
+    "calculation": {
+      "weightedSum": 372.75,
+      "weightedExposureFactor": 3.7275,
+      "inversePartialScore": 0.2682763246,
+      "profileReferenceFactor": 0.2,
+      "normalizationFactor": 6,
+      "scoreBeforeClamp": 8.0482897384,
+      "clampMinimum": 0,
+      "clampMaximum": 10,
+      "parameterStatus": "illustrative",
+      "formula": "score = clamp((1 / (Σ(dwellingCount × categoryWeight) / totalDwellingCount)) / profileReferenceFactor × 6, 0, 10)"
+    },
+    "provenance": {
+      "generatedAt": "2026-12-08T14:00:00Z",
+      "sourceObservationIds": [
+        "sta:no2-contour-001",
+        "sta:no2-contour-002",
+        "sta:no2-contour-003",
+        "sta:no2-contour-004"
+      ],
+      "sourceObservationCollection": "https://example.org/sensorthings/v1.1/Observations?$filter=Datastream/id%20eq%20no2-contours",
+      "dwellingDataset": "https://example.org/datasets/synthetic-dwellings",
+      "classificationTable": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#indicator-luchtkwaliteit-no2-srm2"
+    }
   }
 }

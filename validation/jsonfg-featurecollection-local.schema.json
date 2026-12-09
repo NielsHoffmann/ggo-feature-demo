@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "type",
+    "conformsTo",
+    "timeStamp",
+    "numberMatched",
+    "numberReturned",
+    "links",
+    "features"
+  ],
+  "properties": {
+    "type": {
+      "const": "FeatureCollection"
+    },
+    "conformsTo": {
+      "type": "array",
+      "allOf": [
+        {
+          "contains": {
+            "const": "http://www.opengis.net/spec/json-fg-1/1.0/conf/core"
+          }
+        },
+        {
+          "contains": {
+            "const": "http://www.opengis.net/spec/json-fg-1/1.0/conf/api"
+          }
+        }
+      ]
+    },
+    "timeStamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "numberMatched": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "numberReturned": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "links": {
+      "type": "array"
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

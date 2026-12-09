@@ -1,0 +1,8 @@
+examples:
+  - title: Generic dwelling-weighted NO2 feature
+    content: >-
+      Synthetic JSON-FG example aligned with the dwelling-weighted indicator
+      result. Values marked illustrative are not normative GGO parameters.
+    snippets:
+      - language: json
+        ref: example.json

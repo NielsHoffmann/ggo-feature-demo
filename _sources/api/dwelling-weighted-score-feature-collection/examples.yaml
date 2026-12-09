@@ -1,0 +1,8 @@
+examples:
+  - title: OGC API Features JSON-FG response
+    content: >-
+      Synthetic JSON-FG example aligned with the dwelling-weighted indicator
+      result. Values marked illustrative are not normative GGO parameters.
+    snippets:
+      - language: json
+        ref: example.json

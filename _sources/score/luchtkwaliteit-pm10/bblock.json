@@ -1,22 +1,31 @@
 {
-  "name": "Luchtkwaliteit – PM10 als JSON-FG Feature",
-  "abstract": "JSON-FG/OGC API Feature met het geïmporteerde GGO-scoreblok Luchtkwaliteit – PM10.",
+  "name": "JSON-FG feature for dwelling-weighted PM10 score",
+  "abstract": "JSON-FG profile for a PM10 dwelling-weighted score. Included parameter values are explicitly illustrative.",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-03T08:32:26+01:00",
+  "dateTimeAddition": "2026-12-08T00:00:00Z",
   "itemClass": "schema",
-  "version": "0.3",
-  "dateOfLastChange": "2026-12-04",
-  "scope": "unstable",
-  "tags": [
-    "ggo",
-    "json-fg",
-    "ogc-api-features",
-    "score",
-    "lucht",
-    "json-ld"
+  "version": "0.4.0",
+  "license": "Apache-2.0",
+  "sources": [
+    {
+      "title": "OGC Features and Geometries JSON – Part 1: Core 1.0",
+      "link": "https://docs.ogc.org/is/21-045r1/21-045r1.html"
+    },
+    {
+      "title": "Handboek GGO Digital Twin Provincie Utrecht – Technische beschrijving",
+      "link": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html"
+    }
   ],
-  "isProfileOf": [
-    "geonovum-labs.ggo.features.core.score-feature",
-    "geonovum-labs.ggo.score.luchtkwaliteit-pm10"
-  ]
+  "tags": [
+    "GGO",
+    "JSON-FG",
+    "OGC API Features",
+    "dwelling exposure"
+  ],
+  "highlighted": false,
+  "dependsOn": [
+    "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
+    "geonovum-labs.ggo.features.core.dwelling-weighted-score-feature"
+  ],
+  "isProfileOf": "geonovum-labs.ggo.features.core.dwelling-weighted-score-feature"
 }

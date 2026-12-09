@@ -1,0 +1,133 @@
+{
+  "totalDwellingCount": 100,
+  "classifiedDwellingCount": 100,
+  "unclassifiedDwellingCount": 0,
+  "classes": [
+    {
+      "classId": "no2-lt-10",
+      "unit": "µg/m³",
+      "categoryWeight": 3.0,
+      "dwellingCount": 25,
+      "share": 0.25,
+      "sourceObservationIds": [
+        "sta:no2-contour-001"
+      ],
+      "maximumExclusive": 10
+    },
+    {
+      "classId": "no2-10-12",
+      "unit": "µg/m³",
+      "categoryWeight": 3.0,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 10,
+      "maximumExclusive": 12
+    },
+    {
+      "classId": "no2-12-14",
+      "unit": "µg/m³",
+      "categoryWeight": 3.16,
+      "dwellingCount": 25,
+      "share": 0.25,
+      "sourceObservationIds": [
+        "sta:no2-contour-002"
+      ],
+      "minimumInclusive": 12,
+      "maximumExclusive": 14
+    },
+    {
+      "classId": "no2-14-16",
+      "unit": "µg/m³",
+      "categoryWeight": 3.41,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 14,
+      "maximumExclusive": 16
+    },
+    {
+      "classId": "no2-16-18",
+      "unit": "µg/m³",
+      "categoryWeight": 3.75,
+      "dwellingCount": 25,
+      "share": 0.25,
+      "sourceObservationIds": [
+        "sta:no2-contour-003"
+      ],
+      "minimumInclusive": 16,
+      "maximumExclusive": 18
+    },
+    {
+      "classId": "no2-18-20",
+      "unit": "µg/m³",
+      "categoryWeight": 4.29,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 18,
+      "maximumExclusive": 20
+    },
+    {
+      "classId": "no2-20-22",
+      "unit": "µg/m³",
+      "categoryWeight": 5.0,
+      "dwellingCount": 25,
+      "share": 0.25,
+      "sourceObservationIds": [
+        "sta:no2-contour-004"
+      ],
+      "minimumInclusive": 20,
+      "maximumExclusive": 22
+    },
+    {
+      "classId": "no2-22-24",
+      "unit": "µg/m³",
+      "categoryWeight": 6.0,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 22,
+      "maximumExclusive": 24
+    },
+    {
+      "classId": "no2-24-26",
+      "unit": "µg/m³",
+      "categoryWeight": 7.5,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 24,
+      "maximumExclusive": 26
+    },
+    {
+      "classId": "no2-26-28",
+      "unit": "µg/m³",
+      "categoryWeight": 10.0,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 26,
+      "maximumExclusive": 28
+    },
+    {
+      "classId": "no2-28-32",
+      "unit": "µg/m³",
+      "categoryWeight": 15.0,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 28,
+      "maximumExclusive": 32
+    },
+    {
+      "classId": "no2-gt-32",
+      "unit": "µg/m³",
+      "categoryWeight": 30.0,
+      "dwellingCount": 0,
+      "share": 0.0,
+      "sourceObservationIds": [],
+      "minimumInclusive": 32
+    }
+  ]
+}

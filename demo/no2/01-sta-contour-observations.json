@@ -1,0 +1,88 @@
+{
+  "value": [
+    {
+      "@iot.id": "no2-contour-001",
+      "@iot.selfLink": "https://example.org/sensorthings/v1.1/Observations(no2-contour-001)",
+      "phenomenonTime": "2025-01-01T00:00:00Z/2025-12-31T23:59:59Z",
+      "resultTime": "2026-01-15T12:00:00Z",
+      "result": 9.5,
+      "resultQuality": "synthetic-demo",
+      "Datastream": {
+        "@iot.id": "no2-contours",
+        "ObservedProperty": {
+          "@iot.id": "NO2",
+          "name": "Nitrogen dioxide concentration"
+        },
+        "unitOfMeasurement": {
+          "name": "microgram per cubic metre",
+          "symbol": "µg/m³",
+          "definition": "http://qudt.org/vocab/unit/MicroGM-PER-M3"
+        }
+      },
+      "FeatureOfInterest@iot.navigationLink": "https://example.org/sensorthings/v1.1/FeaturesOfInterest(no2-contour-001)"
+    },
+    {
+      "@iot.id": "no2-contour-002",
+      "@iot.selfLink": "https://example.org/sensorthings/v1.1/Observations(no2-contour-002)",
+      "phenomenonTime": "2025-01-01T00:00:00Z/2025-12-31T23:59:59Z",
+      "resultTime": "2026-01-15T12:00:00Z",
+      "result": 13.0,
+      "resultQuality": "synthetic-demo",
+      "Datastream": {
+        "@iot.id": "no2-contours",
+        "ObservedProperty": {
+          "@iot.id": "NO2",
+          "name": "Nitrogen dioxide concentration"
+        },
+        "unitOfMeasurement": {
+          "name": "microgram per cubic metre",
+          "symbol": "µg/m³",
+          "definition": "http://qudt.org/vocab/unit/MicroGM-PER-M3"
+        }
+      },
+      "FeatureOfInterest@iot.navigationLink": "https://example.org/sensorthings/v1.1/FeaturesOfInterest(no2-contour-002)"
+    },
+    {
+      "@iot.id": "no2-contour-003",
+      "@iot.selfLink": "https://example.org/sensorthings/v1.1/Observations(no2-contour-003)",
+      "phenomenonTime": "2025-01-01T00:00:00Z/2025-12-31T23:59:59Z",
+      "resultTime": "2026-01-15T12:00:00Z",
+      "result": 17.0,
+      "resultQuality": "synthetic-demo",
+      "Datastream": {
+        "@iot.id": "no2-contours",
+        "ObservedProperty": {
+          "@iot.id": "NO2",
+          "name": "Nitrogen dioxide concentration"
+        },
+        "unitOfMeasurement": {
+          "name": "microgram per cubic metre",
+          "symbol": "µg/m³",
+          "definition": "http://qudt.org/vocab/unit/MicroGM-PER-M3"
+        }
+      },
+      "FeatureOfInterest@iot.navigationLink": "https://example.org/sensorthings/v1.1/FeaturesOfInterest(no2-contour-003)"
+    },
+    {
+      "@iot.id": "no2-contour-004",
+      "@iot.selfLink": "https://example.org/sensorthings/v1.1/Observations(no2-contour-004)",
+      "phenomenonTime": "2025-01-01T00:00:00Z/2025-12-31T23:59:59Z",
+      "resultTime": "2026-01-15T12:00:00Z",
+      "result": 21.0,
+      "resultQuality": "synthetic-demo",
+      "Datastream": {
+        "@iot.id": "no2-contours",
+        "ObservedProperty": {
+          "@iot.id": "NO2",
+          "name": "Nitrogen dioxide concentration"
+        },
+        "unitOfMeasurement": {
+          "name": "microgram per cubic metre",
+          "symbol": "µg/m³",
+          "definition": "http://qudt.org/vocab/unit/MicroGM-PER-M3"
+        }
+      },
+      "FeatureOfInterest@iot.navigationLink": "https://example.org/sensorthings/v1.1/FeaturesOfInterest(no2-contour-004)"
+    }
+  ]
+}

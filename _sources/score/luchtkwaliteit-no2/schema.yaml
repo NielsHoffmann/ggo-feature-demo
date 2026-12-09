@@ -1,11 +1,21 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Luchtkwaliteit – NO₂ als JSON-FG Feature
-description: Verbindt een JSON-FG Feature met het geïmporteerde indicatorschema geonovum-labs.ggo.score.luchtkwaliteit-no2.
+$id: https://nielshoffmann.github.io/ggo-feature-demo/schema/score/luchtkwaliteit-no2
 allOf:
-- $ref: bblocks://geonovum-labs.ggo.features.core.score-feature
-- type: object
-  properties:
-    featureType:
-      const: GGO_NO2Score
+  - $ref: bblocks://geonovum-labs.ggo.features.core.dwelling-weighted-score-feature
+  - type: object
     properties:
-      $ref: bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2
+      featureType:
+        contains:
+          const: https://data.geonovum.nl/def/ggo/NO2DwellingWeightedScoreFeature
+      featureSchema:
+        pattern: /score/luchtkwaliteit-no2/schema\.json$
+      properties:
+        allOf:
+          - $ref: bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2
+          - type: object
+            required: [indicatorId, observationBasis, dwellingDistribution, calculation, provenance]
+            properties:
+              indicatorId:
+                const: geonovum-labs.ggo.score.luchtkwaliteit-no2
+              observationBasis:
+                const: dwelling-count-per-concentration-contour

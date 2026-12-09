@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "indicatorId",
+    "indicator",
+    "areaId",
+    "score",
+    "qualityLevel",
+    "observationBasis",
+    "dwellingDistribution",
+    "calculation",
+    "provenance"
+  ],
+  "properties": {
+    "indicatorId": {
+      "type": "string"
+    },
+    "indicator": {
+      "type": "string"
+    },
+    "areaId": {
+      "type": "string"
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "qualityLevel": {
+      "enum": [
+        "minimale-kwaliteit",
+        "basiskwaliteit",
+        "optimale-kwaliteit"
+      ]
+    },
+    "observationBasis": {
+      "const": "dwelling-count-per-concentration-contour"
+    },
+    "dwellingDistribution": {
+      "type": "object",
+      "required": [
+        "totalDwellingCount",
+        "classifiedDwellingCount",
+        "unclassifiedDwellingCount",
+        "classes"
+      ],
+      "properties": {
+        "totalDwellingCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "classifiedDwellingCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unclassifiedDwellingCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "classes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "classId",
+              "unit",
+              "categoryWeight",
+              "dwellingCount",
+              "share",
+              "sourceObservationIds"
+            ],
+            "properties": {
+              "classId": {
+                "type": "string"
+              },
+              "unit": {
+                "const": "µg/m³"
+              },
+              "categoryWeight": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              },
+              "dwellingCount": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "share": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "sourceObservationIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "calculation": {
+      "type": "object",
+      "required": [
+        "weightedSum",
+        "weightedExposureFactor",
+        "inversePartialScore",
+        "profileReferenceFactor",
+        "normalizationFactor",
+        "scoreBeforeClamp",
+        "parameterStatus"
+      ],
+      "properties": {
+        "parameterStatus": {
+          "enum": [
+            "illustrative",
+            "adopted",
+            "provisional"
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "type": "object"
+    }
+  }
+}

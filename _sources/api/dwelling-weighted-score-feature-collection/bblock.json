@@ -1,0 +1,30 @@
+{
+  "name": "JSON-FG FeatureCollection for GGO dwelling-weighted scores",
+  "abstract": "OGC API Features response containing NO2 and/or PM10 dwelling-weighted JSON-FG score features.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-08T00:00:00Z",
+  "itemClass": "schema",
+  "version": "0.4.0",
+  "license": "Apache-2.0",
+  "sources": [
+    {
+      "title": "OGC Features and Geometries JSON – Part 1: Core 1.0",
+      "link": "https://docs.ogc.org/is/21-045r1/21-045r1.html"
+    },
+    {
+      "title": "Handboek GGO Digital Twin Provincie Utrecht – Technische beschrijving",
+      "link": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html"
+    }
+  ],
+  "tags": [
+    "GGO",
+    "JSON-FG",
+    "OGC API Features",
+    "dwelling exposure"
+  ],
+  "highlighted": true,
+  "dependsOn": [
+    "geonovum-labs.ggo.features.score.luchtkwaliteit-no2",
+    "geonovum-labs.ggo.features.score.luchtkwaliteit-pm10"
+  ]
+}

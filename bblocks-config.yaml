@@ -1,11 +1,18 @@
-name: GGO-scorefeatures in JSON-FG voor OGC API Features
-abstract: JSON-FG- en OGC API Features-profielen die GGO-scoreblokken uit een afzonderlijk register hergebruiken.
-description: Demonstratieregister met een generieke GGO-scorefeature, NO2- en PM10-profielen, een JSON-FG FeatureCollection-respons en JSON-LD-semantiek.
+name: GGO JSON-FG Feature Demo Register
+abstract: >-
+  JSON-FG feature profiles for dwelling-weighted GGO indicator results. The
+  examples preserve the complete chain from SensorThings contour observations
+  through dwelling counts and indicator scoring to OGC API Features output.
+description: >-
+  Companion register for the geonovum-labs.ggo indicator register. Version
+  0.4.0 aligns the feature properties with the dwelling-weighted score
+  model introduced for NO2 and retains a clearly marked illustrative PM10
+  profile.
 identifier-prefix: geonovum-labs.ggo.features.
+license: Apache-2.0
 imports:
   - default
-  # Vervang deze voorbeeld-URL door de gepubliceerde build/register.json van het eerste GGO-register.
-  - https://nielshoffmann.github.io/ggo-register/build/register.json
+  - https://nielshoffmann.github.io/ggo-register
 schema-oas30-downcompile: true
 viewer:
-  show-imported-depth: 0
+  show-imported-depth: 1
